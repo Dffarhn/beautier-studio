@@ -4,7 +4,6 @@ import Navbar from '../home/Navbar.jsx'
 import Footer from '../home/Footer.jsx'
 import FloatingWhatsAppButton from '../home/FloatingWhatsAppButton.jsx'
 import { packages, services } from '../home/mockData.js'
-import { usePageSeo } from '../../seo/usePageSeo.js'
 
 const DUMMY_MEMBER_STORAGE_KEY = 'dummyMemberLoggedIn'
 const DUMMY_MEMBER_PROFILE_STORAGE_KEY = 'dummyMemberProfile'
@@ -128,13 +127,6 @@ function statusPillClass(status) {
 }
 
 export default function MemberAreaPage() {
-  usePageSeo({
-    title: 'Member area',
-    description:
-      'Area member Beautier Studio — riwayat booking, diskon tier, dan poin (akun demo).',
-    noindex: true,
-  })
-
   const navigate = useNavigate()
   const [member, setMember] = useState(null)
   const [bookings, setBookings] = useState([])
@@ -871,9 +863,7 @@ export default function MemberAreaPage() {
               </p>
               <p>
                 Cabang:{' '}
-                <span className="font-medium">
-                  {selectedBooking.branch || 'Beautier Studio Agast'}
-                </span>
+                <span className="font-medium">{selectedBooking.branch || 'Semarang Outlet'}</span>
               </p>
               <p>
                 Therapist:{' '}

@@ -3,8 +3,6 @@ import Navbar from '../home/Navbar.jsx'
 import Footer from '../home/Footer.jsx'
 import FloatingWhatsAppButton from '../home/FloatingWhatsAppButton.jsx'
 import { useBookingStore } from '../../features/booking/store/useBookingStore.js'
-import { usePageSeo } from '../../seo/usePageSeo.js'
-import { SEO_LOCATION, truncateMetaDescription } from '../../seo/seoConfig.js'
 import {
   branches,
   bookingServices,
@@ -400,31 +398,11 @@ function SummaryBar() {
 }
 
 export default function BookingPage() {
-  usePageSeo({
-    title: `Booking online salon di ${SEO_LOCATION.locality}`,
-    description: truncateMetaDescription(
-      `Pilih cabang (utama: ${SEO_LOCATION.outletName}), layanan, therapist, dan jadwal — booking online Beautier Studio ${SEO_LOCATION.areaLabel}.`,
-    ),
-  })
-
   return (
     <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
       <Navbar />
       <main className="mt-16 flex-1 border-b border-pink-100/40 bg-[#FFF7F9] py-10 sm:py-14">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-8 max-w-2xl space-y-2">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
-              Booking
-            </p>
-            <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
-              Reservasi treatment di {SEO_LOCATION.areaLabel}
-            </h1>
-            <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
-              Salon kecantikan Beautier Studio — booking facial, hair treatment,
-              dan layanan lain secara online. Pilih cabang, layanan, lalu amankan
-              jadwalmu.
-            </p>
-          </div>
           <BranchSelector />
           <MostLovedServices />
           <ServiceList />

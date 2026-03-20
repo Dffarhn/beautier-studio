@@ -1,9 +1,8 @@
 export const branches = [
   {
-    id: 'agast',
-    name: 'Beautier Studio Agast',
-    address:
-      'Jl. Contoh No. 1, Agast, Kabupaten Asmat, Papua Selatan',
+    id: 'semarang',
+    name: 'Semarang',
+    address: 'Jl. Pandanaran No. 10, Semarang',
   },
   {
     id: 'jakarta',

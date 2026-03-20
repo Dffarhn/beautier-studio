@@ -19,8 +19,8 @@ export default function OutletsSection() {
     <Section
       id="outlets"
       eyebrow="Outlet"
-      title="Lokasi salon di Agast, Kabupaten Asmat."
-      description="Tempat perawatan kecantikan terdekat di Agast, Papua Selatan — suasana nyaman, bersih, dan mudah dijangkau. Cek jam operasional sebelum berkunjung."
+      title="Datang langsung ke outlet kami."
+      description="Pilih outlet terdekat dan nikmati pengalaman salon yang nyaman dengan lokasi yang mudah dijangkau."
       tone="muted"
     >
       {outlets.map((o, index) => (

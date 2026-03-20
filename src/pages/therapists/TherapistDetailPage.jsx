@@ -10,8 +10,6 @@ import {
   timeSlots,
 } from '../../features/booking/mockData.js'
 import { useBookingStore } from '../../features/booking/store/useBookingStore.js'
-import { usePageSeo } from '../../seo/usePageSeo.js'
-import { SEO_LOCATION, truncateMetaDescription } from '../../seo/seoConfig.js'
 
 const toISODate = (dateObj) => dateObj.toISOString().slice(0, 10) // YYYY-MM-DD
 
@@ -30,17 +28,6 @@ export default function TherapistDetailPage() {
     () => homeTherapists.find((t) => t.id === id) || null,
     [id],
   )
-
-  const seoTitle = therapist
-    ? `${therapist.name} — therapist ${therapist.specialization} di ${SEO_LOCATION.locality}`
-    : 'Therapist tidak ditemukan'
-  const seoDescription = therapist
-    ? truncateMetaDescription(
-        `${therapist.experience} Layanan ${therapist.specialization} di ${SEO_LOCATION.areaLabel}. Booking online Beautier Studio.`,
-      )
-    : 'Therapist tidak ditemukan. Kembali ke daftar therapist Beautier Studio.'
-
-  usePageSeo({ title: seoTitle, description: seoDescription })
 
   const bookingTherapist = useMemo(() => {
     return bookingTherapists.find((t) => t.id === id) || {
@@ -168,13 +155,9 @@ export default function TherapistDetailPage() {
                 </p>
                 <h1 className="text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
                   {therapist.name}
-                  <span className="mt-1 block text-lg font-medium text-slate-600 sm:text-xl">
-                    {therapist.specialization} · {SEO_LOCATION.areaLabel}
-                  </span>
                 </h1>
                 <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
-                  Therapist Beautier Studio di {SEO_LOCATION.locality} — fokus
-                  pada kenyamanan dan hasil yang konsisten untuk treatment kamu.
+                  {therapist.specialization}
                 </p>
 
                 <div className="flex flex-wrap items-center gap-3 pt-1 text-xs text-slate-500">

@@ -121,7 +121,7 @@ export default function TherapistsSection() {
       id="therapists"
       eyebrow="THERAPISTS"
       title="Therapists yang siap membuatmu merasa lebih percaya diri."
-      description="Tim therapist Beautier Studio di Agast, Kab. Asmat, siap menemani treatment kamu dengan pendekatan profesional dan standar higienis yang konsisten."
+      description="Setiap therapist kami dipilih secara selektif, terlatih, dan berpengalaman, sehingga kamu bisa bersantai dengan rasa aman dan nyaman."
     >
       <p className="mb-4 text-[11px] text-slate-500 sm:text-xs">
         {reducedMotion

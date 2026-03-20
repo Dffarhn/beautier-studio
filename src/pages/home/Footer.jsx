@@ -19,9 +19,8 @@ export default function Footer() {
             </span>
           </div>
           <p className="text-xs leading-relaxed text-slate-600 sm:text-sm">
-            Salon kecantikan &amp; beauty studio di Agast, Kabupaten Asmat,
-            Papua Selatan. Perawatan wajah, rambut, dan spa — booking online
-            mudah.
+            Hair, beauty, and relaxation in one place. Kami membantu kamu
+            merasa lebih percaya diri dengan tampilan terbaikmu.
           </p>
         </div>
 
@@ -77,7 +76,7 @@ export default function Footer() {
                   WhatsApp: 0812-3456-7890
                 </a>
               </li>
-              <li>Agast, Kab. Asmat, Papua Selatan</li>
+              <li>Semarang, Indonesia</li>
             </ul>
           </div>
 

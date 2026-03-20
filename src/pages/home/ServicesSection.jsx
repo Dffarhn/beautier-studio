@@ -2,7 +2,6 @@ import Section from './Section.jsx'
 import { services } from './mockData.js'
 import { Link } from 'react-router-dom'
 import { motion, useReducedMotion } from 'framer-motion'
-import { SEO_LOCATION } from '../../seo/seoConfig.js'
 
 export default function ServicesSection() {
   const reducedMotion = useReducedMotion()
@@ -19,7 +18,7 @@ export default function ServicesSection() {
       id="services"
       eyebrow="Our Service"
       title="Layanan utama untuk tampilan terbaikmu."
-      description={`Facial, hair treatment, nail care & spa di ${SEO_LOCATION.areaLabel}. Pilih layanan dan booking online di Beautier Studio.`}
+      description="Pilih kategori treatment yang sesuai kebutuhanmu. Semua dikerjakan oleh therapist berpengalaman dengan produk pilihan."
       tone="surface"
     >
       <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">

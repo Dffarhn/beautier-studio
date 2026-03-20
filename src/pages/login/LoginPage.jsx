@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { dummyMemberBookings, dummyUsers } from '../home/mockData.js'
-import { usePageSeo } from '../../seo/usePageSeo.js'
 
 const DUMMY_MEMBER_STORAGE_KEY = 'dummyMemberLoggedIn'
 const DUMMY_MEMBER_PROFILE_STORAGE_KEY = 'dummyMemberProfile'
@@ -30,13 +29,6 @@ function getInitialFromName(name) {
 
 export default function LoginPage() {
   const navigate = useNavigate()
-
-  usePageSeo({
-    title: 'Login member & admin',
-    description:
-      'Masuk ke akun demo member atau admin Beautier Studio (staging / MVP).',
-    noindex: true,
-  })
 
   const [selectedDummyUserId, setSelectedDummyUserId] = useState(
     dummyUsers[0]?.id || '',

@@ -16,7 +16,6 @@ import PackagesDetailPage from './packages/PackagesDetailPage.jsx'
 import TherapistsDetailPage from './therapists/TherapistsDetailPage.jsx'
 import { normalizeArray } from './utils/adminUtils.js'
 import { dummyMemberBookings } from '../home/mockData.js'
-import { usePageSeo } from '../../seo/usePageSeo.js'
 
 const DUMMY_ADMIN_STORAGE_KEY = 'dummyAdminLoggedIn'
 const DUMMY_MEMBER_PROFILE_STORAGE_KEY = 'dummyMemberProfile'
@@ -61,13 +60,6 @@ export default function AdminPage() {
           tab === 'customer'
         ? tab
       : 'dashboard'
-
-  usePageSeo({
-    title: `Admin — ${ADMIN_PAGE_TITLES[activePage] || 'Panel'}`,
-    description:
-      'Panel admin internal Beautier Studio — tidak untuk indeks mesin pencari.',
-    noindex: true,
-  })
 
   const sortedBookings = useMemo(() => {
     const copy = [...bookings]

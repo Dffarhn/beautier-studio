@@ -4,8 +4,6 @@ import Navbar from '../home/Navbar.jsx'
 import Footer from '../home/Footer.jsx'
 import FloatingWhatsAppButton from '../home/FloatingWhatsAppButton.jsx'
 import { packages } from '../home/mockData.js'
-import { usePageSeo } from '../../seo/usePageSeo.js'
-import { SEO_LOCATION, truncateMetaDescription } from '../../seo/seoConfig.js'
 
 /** Maks item layanan yang ditampilkan di kartu — sisanya lewat teks + halaman detail */
 const MAX_ITEMS_PREVIEW = 3
@@ -14,13 +12,6 @@ const LOAD_MORE_STEP = 6
 
 export default function PackagesPage() {
   const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE)
-
-  usePageSeo({
-    title: `Paket salon & beauty di ${SEO_LOCATION.locality}`,
-    description: truncateMetaDescription(
-      `Paket perawatan kecantikan hemat waktu di ${SEO_LOCATION.areaLabel}. Full makeover, relax package — harga transparan & booking online Beautier Studio.`,
-    ),
-  })
 
   const visiblePackages = useMemo(
     () => packages.slice(0, visibleCount),
@@ -39,11 +30,11 @@ export default function PackagesPage() {
                 Packages
               </p>
               <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
-                Paket salon premium di {SEO_LOCATION.locality}
+                Paket siap pakai untuk kamu yang anti ribet.
               </h1>
               <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
-                Beauty package siap pakai di {SEO_LOCATION.areaLabel}: lihat isi
-                paket, durasi, dan harga sebelum booking online.
+                Lihat detail isi paket, durasi, dan harga sebelum lanjut ke
+                booking.
               </p>
               {packages.length > 0 ? (
                 <p className="text-xs text-slate-500">

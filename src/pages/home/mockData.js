@@ -297,10 +297,9 @@ export const dummyUsers = [
 
 export const outlets = [
   {
-    id: 'agast-outlet',
-    name: 'Beautier Studio Agast',
-    address:
-      'Jl. Contoh No. 1, Agast, Kabupaten Asmat, Papua Selatan',
+    id: 'semarang-outlet',
+    name: 'Semarang Outlet',
+    address: 'Jl. Pandanaran No. 10, Semarang',
     openingHours: 'Setiap hari, 10.00 – 21.00',
   },
 ]
@@ -315,7 +314,7 @@ export const dummyMemberBookings = [
     itemName: 'Facial',
     time: '10:00',
     therapist: 'Dewi',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Completed',
   },
   {
@@ -325,7 +324,7 @@ export const dummyMemberBookings = [
     itemName: 'Relax Package',
     time: '11:30',
     therapist: 'Siti',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Completed',
   },
   {
@@ -335,7 +334,7 @@ export const dummyMemberBookings = [
     itemName: 'Hair Treatment',
     time: '13:00',
     therapist: 'Dewi',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Scheduled',
   },
   {
@@ -345,7 +344,7 @@ export const dummyMemberBookings = [
     itemName: 'Nail Care',
     time: '14:30',
     therapist: 'Siti',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Completed',
   },
   {
@@ -355,7 +354,7 @@ export const dummyMemberBookings = [
     itemName: 'Full Makeover',
     time: '09:30',
     therapist: 'Dewi',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Scheduled',
   },
   {
@@ -365,7 +364,7 @@ export const dummyMemberBookings = [
     itemName: 'Spa',
     time: '15:30',
     therapist: 'Siti',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Scheduled',
   },
   {
@@ -375,7 +374,7 @@ export const dummyMemberBookings = [
     itemName: 'Facial',
     time: '10:30',
     therapist: 'Dewi',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Completed',
   },
   {
@@ -385,7 +384,7 @@ export const dummyMemberBookings = [
     itemName: 'Facial',
     time: '12:30',
     therapist: 'Siti',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Completed',
   },
   {
@@ -395,7 +394,7 @@ export const dummyMemberBookings = [
     itemName: 'Nail Care',
     time: '14:30',
     therapist: 'Dewi',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Scheduled',
   },
   {
@@ -405,7 +404,7 @@ export const dummyMemberBookings = [
     itemName: 'Relax Package',
     time: '09:00',
     therapist: 'Siti',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Completed',
   },
   {
@@ -415,7 +414,7 @@ export const dummyMemberBookings = [
     itemName: 'Hair Treatment',
     time: '11:30',
     therapist: 'Dewi',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Completed',
   },
   {
@@ -425,7 +424,7 @@ export const dummyMemberBookings = [
     itemName: 'Full Makeover',
     time: '13:30',
     therapist: 'Siti',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Completed',
   },
   {
@@ -435,7 +434,7 @@ export const dummyMemberBookings = [
     itemName: 'Spa',
     time: '10:00',
     therapist: 'Dewi',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Completed',
   },
   {
@@ -445,7 +444,7 @@ export const dummyMemberBookings = [
     itemName: 'Facial',
     time: '16:00',
     therapist: 'Siti',
-    branch: 'Beautier Studio Agast',
+    branch: 'Semarang Outlet',
     status: 'Scheduled',
   },
 ]

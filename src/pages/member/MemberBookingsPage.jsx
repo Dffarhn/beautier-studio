@@ -3,7 +3,6 @@ import { Link, useNavigate } from 'react-router-dom'
 import Navbar from '../home/Navbar.jsx'
 import Footer from '../home/Footer.jsx'
 import FloatingWhatsAppButton from '../home/FloatingWhatsAppButton.jsx'
-import { usePageSeo } from '../../seo/usePageSeo.js'
 
 const DUMMY_MEMBER_STORAGE_KEY = 'dummyMemberLoggedIn'
 const DUMMY_MEMBER_PROFILE_STORAGE_KEY = 'dummyMemberProfile'
@@ -26,13 +25,6 @@ function statusPillClass(status) {
 }
 
 export default function MemberBookingsPage() {
-  usePageSeo({
-    title: 'Riwayat booking member',
-    description:
-      'Daftar riwayat booking member Beautier Studio (area login demo).',
-    noindex: true,
-  })
-
   const navigate = useNavigate()
   const [member, setMember] = useState(null)
   const [bookings, setBookings] = useState([])

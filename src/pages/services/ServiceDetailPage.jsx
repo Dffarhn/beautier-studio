@@ -3,23 +3,10 @@ import Navbar from '../home/Navbar.jsx'
 import Footer from '../home/Footer.jsx'
 import FloatingWhatsAppButton from '../home/FloatingWhatsAppButton.jsx'
 import { services } from '../home/mockData.js'
-import { usePageSeo } from '../../seo/usePageSeo.js'
-import { SEO_LOCATION, truncateMetaDescription } from '../../seo/seoConfig.js'
 
 export default function ServiceDetailPage() {
   const { id } = useParams()
   const service = services.find((s) => s.id === id)
-
-  const seoTitle = service
-    ? `${service.name} di ${SEO_LOCATION.locality}`
-    : 'Layanan tidak ditemukan'
-  const seoDescription = service
-    ? truncateMetaDescription(
-        `${service.longDescription || service.description} Booking ${service.name} di ${SEO_LOCATION.areaLabel}.`,
-      )
-    : 'Layanan tidak ditemukan. Kembali ke daftar services Beautier Studio.'
-
-  usePageSeo({ title: seoTitle, description: seoDescription })
 
   if (!service) {
     return (
@@ -66,16 +53,9 @@ export default function ServiceDetailPage() {
                 Service Detail
               </p>
               <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
-                {service.name}{' '}
-                <span className="block text-lg font-medium text-slate-600 sm:text-xl">
-                  di {SEO_LOCATION.areaLabel}
-                </span>
+                {service.name}
               </h1>
               <p>{service.longDescription}</p>
-              <p className="text-xs text-slate-500 sm:text-sm">
-                Tersedia di salon Beautier Studio {SEO_LOCATION.locality} — booking
-                online untuk jadwal yang kamu inginkan.
-              </p>
               <div className="grid gap-3 text-xs sm:text-sm">
                 <div>
                   <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">

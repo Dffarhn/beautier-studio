@@ -3,17 +3,8 @@ import Navbar from '../home/Navbar.jsx'
 import Footer from '../home/Footer.jsx'
 import FloatingWhatsAppButton from '../home/FloatingWhatsAppButton.jsx'
 import { services } from '../home/mockData.js'
-import { usePageSeo } from '../../seo/usePageSeo.js'
-import { SEO_LOCATION, truncateMetaDescription } from '../../seo/seoConfig.js'
 
 export default function ServicesPage() {
-  usePageSeo({
-    title: `Perawatan wajah & rambut di ${SEO_LOCATION.locality}`,
-    description: truncateMetaDescription(
-      `Layanan facial, hair treatment, nail care, dan spa di ${SEO_LOCATION.areaLabel}. Beauty studio Beautier Studio — lihat harga & durasi lalu booking online.`,
-    ),
-  })
-
   return (
     <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
       <Navbar />
@@ -25,12 +16,11 @@ export default function ServicesPage() {
                 Services
               </p>
               <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
-                Facial, hair treatment &amp; spa di {SEO_LOCATION.locality}
+                Pilih layanan yang kamu butuhkan.
               </h1>
               <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
-                Salon kecantikan di {SEO_LOCATION.areaLabel}: pilih layanan,
-                lihat detail durasi &amp; harga, lalu lanjut booking online di
-                Beautier Studio.
+                Semua service di bawah bisa kamu klik untuk melihat detail durasi
+                dan harga sebelum booking.
               </p>
             </div>
 

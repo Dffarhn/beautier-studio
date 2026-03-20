@@ -3,8 +3,6 @@ import Navbar from '../home/Navbar.jsx'
 import Footer from '../home/Footer.jsx'
 import FloatingWhatsAppButton from '../home/FloatingWhatsAppButton.jsx'
 import { packages, services } from '../home/mockData.js'
-import { usePageSeo } from '../../seo/usePageSeo.js'
-import { SEO_LOCATION, truncateMetaDescription } from '../../seo/seoConfig.js'
 
 export default function PackageDetailPage() {
   const { id } = useParams()
@@ -12,17 +10,6 @@ export default function PackageDetailPage() {
   const rating = 4.9
   const bookedThisWeek = 12
   const happyCustomers = 120
-
-  const seoTitle = pkg
-    ? `Paket ${pkg.name} di ${SEO_LOCATION.locality}`
-    : 'Paket tidak ditemukan'
-  const seoDescription = pkg
-    ? truncateMetaDescription(
-        `${pkg.longDescription} Tersedia di ${SEO_LOCATION.areaLabel}. Booking paket Beautier Studio.`,
-      )
-    : 'Paket tidak ditemukan. Kembali ke daftar paket Beautier Studio.'
-
-  usePageSeo({ title: seoTitle, description: seoDescription })
 
   const findServiceForItem = (itemLabel) => {
     const nameMap = {
@@ -99,9 +86,6 @@ export default function PackageDetailPage() {
                 </p>
                 <h1 className="text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
                   {pkg.name}
-                  <span className="mt-1 block text-lg font-medium text-slate-600 sm:text-xl">
-                    Paket salon di {SEO_LOCATION.areaLabel}
-                  </span>
                 </h1>
                 <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
                   {pkg.longDescription}

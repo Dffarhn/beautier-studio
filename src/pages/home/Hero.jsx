@@ -78,10 +78,8 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
             className="text-balance text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl"
           >
-            Salon kecantikan profesional di Agast
-            <span className="block text-[#F9A8D4]">
-              Beautier Studio · Kab. Asmat, Papua Selatan
-            </span>
+            Beautier Studio
+            <span className="block text-[#F9A8D4]">Simple • Beauty • Elegant</span>
           </MotionH1>
           <MotionP
             initial={entranceInitial}
@@ -89,9 +87,9 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="max-w-md text-sm leading-relaxed text-slate-100/90 sm:max-w-lg sm:text-base"
           >
-            Beauty studio terpercaya untuk perawatan wajah &amp; rambut, facial,
-            hair treatment, hingga spa relaksasi — siap bantu kamu tampil lebih
-            percaya diri. Booking online mudah.
+            Saatnya kamu mulai versi terbaikmu 💛 Dari hair treatment hingga
+            relaksasi, semua kami siapkan untuk bikin kamu tampil lebih percaya
+            diri dan merasa lebih nyaman.
           </MotionP>
 
           <MotionDiv
@@ -123,7 +121,7 @@ export default function Hero() {
           >
             <div className="flex items-center gap-2">
               <span className="inline-block h-2 w-2 rounded-full bg-emerald-400" />
-              <span>Therapist terlatih</span>
+              <span>Certified Therapists</span>
             </div>
             <div className="flex items-center gap-2">
               <span className="inline-block h-2 w-2 rounded-full bg-pink-300" />
