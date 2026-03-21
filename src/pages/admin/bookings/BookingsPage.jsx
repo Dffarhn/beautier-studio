@@ -121,7 +121,7 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
 
   return (
     <div className="space-y-6">
-      <div className="rounded-3xl border border-pink-100/60 bg-white/70 p-6 backdrop-blur">
+      <div className="rounded-3xl border border-brand-border-subtle/70 bg-white/70 p-6 backdrop-blur">
         <h1 className="text-2xl font-semibold text-slate-900">
           Bookings Inbox (Dummy)
         </h1>
@@ -130,7 +130,7 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
         </p>
       </div>
 
-      <div className="rounded-3xl border border-pink-100 bg-white p-5">
+      <div className="rounded-3xl border border-brand-border-subtle bg-white p-5">
         <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
@@ -152,8 +152,8 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
               onClick={() => setDayFilter('today')}
               className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
                 dayFilter === 'today'
-                  ? 'border-transparent bg-linear-to-r from-[#BE123C] to-[#9D174D] text-white shadow-sm shadow-pink-300/60'
-                  : 'border-pink-200 bg-white/70 text-slate-700 hover:bg-[#FFF7F9]'
+                  ? 'border-transparent bg-linear-to-r from-brand-primary to-brand-primary-deep text-white shadow-[var(--brand-shadow-md)]'
+                  : 'border-brand-border bg-white/70 text-slate-700 hover:bg-brand-surface-soft'
               }`}
               aria-pressed={dayFilter === 'today'}
             >
@@ -165,8 +165,8 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
               onClick={() => setDayFilter('all')}
               className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
                 dayFilter === 'all'
-                  ? 'border-transparent bg-linear-to-r from-[#BE123C] to-[#9D174D] text-white shadow-sm shadow-pink-300/60'
-                  : 'border-pink-200 bg-white/70 text-slate-700 hover:bg-[#FFF7F9]'
+                  ? 'border-transparent bg-linear-to-r from-brand-primary to-brand-primary-deep text-white shadow-[var(--brand-shadow-md)]'
+                  : 'border-brand-border bg-white/70 text-slate-700 hover:bg-brand-surface-soft'
               }`}
               aria-pressed={dayFilter === 'all'}
             >
@@ -176,11 +176,11 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
         </div>
 
         <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
-          <div className="rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4">
+          <div className="rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4">
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
               Total
             </p>
-            <p className="mt-2 text-xl font-semibold text-[#BE123C]">{dayStats.total}</p>
+            <p className="mt-2 text-xl font-semibold text-brand-primary">{dayStats.total}</p>
           </div>
           <div className="rounded-2xl border border-emerald-100 bg-emerald-50 p-4">
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-emerald-700">
@@ -190,18 +190,18 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
               {dayStats.completed}
             </p>
           </div>
-          <div className="rounded-2xl border border-pink-200 bg-[#FFF7F9] p-4">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#BE123C]">
+          <div className="rounded-2xl border border-brand-border bg-brand-surface-soft p-4">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-brand-primary">
               Scheduled
             </p>
-            <p className="mt-2 text-xl font-semibold text-[#BE123C]">
+            <p className="mt-2 text-xl font-semibold text-brand-primary">
               {dayStats.scheduled}
             </p>
           </div>
         </div>
       </div>
 
-      <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+      <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex-1">
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
@@ -212,13 +212,13 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Cari: nama service/therapist/branch/status..."
-                className="w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
               />
 
               <select
                 value={status}
                 onChange={(e) => setStatus(e.target.value)}
-                className="w-full sm:w-44 rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="w-full sm:w-44 rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
               >
                 <option value="all">All status</option>
                 <option value="completed">Completed</option>
@@ -228,7 +228,7 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
               <select
                 value={type}
                 onChange={(e) => setType(e.target.value)}
-                className="w-full sm:w-44 rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="w-full sm:w-44 rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
               >
                 <option value="all">All type</option>
                 <option value="Service">Service</option>
@@ -248,7 +248,7 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
                 setStatus('all')
                 setType('all')
               }}
-              className="mt-2 inline-flex items-center justify-center rounded-xl border border-pink-200 bg-white px-4 py-2 text-xs font-semibold text-[#BE123C] hover:bg-[#FFF7F9]"
+              className="mt-2 inline-flex items-center justify-center rounded-xl border border-brand-border bg-white px-4 py-2 text-xs font-semibold text-brand-primary hover:bg-brand-surface-soft"
             >
               Reset
             </button>
@@ -258,7 +258,7 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
 
       <div className="space-y-4">
         {filteredBookings.length === 0 ? (
-          <div className="rounded-3xl border border-pink-100 bg-white p-6 text-sm text-slate-600">
+          <div className="rounded-3xl border border-brand-border-subtle bg-white p-6 text-sm text-slate-600">
             Belum ada booking masuk dummy. Login member dulu lewat
             `Masuk Member (Dummy)`.
           </div>
@@ -267,7 +267,7 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
             {filteredBookings.map((b) => (
               <article
                 key={b.id}
-                className="rounded-3xl border border-pink-100 bg-white p-6"
+                className="rounded-3xl border border-brand-border-subtle bg-white p-6"
               >
                 <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                   <div className="min-w-0 space-y-1">
@@ -294,7 +294,7 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
                     <button
                       type="button"
                       onClick={() => window.alert('MVP read-only: mark completed')}
-                      className="rounded-full border border-pink-200 bg-white px-3 py-1 text-xs font-semibold text-[#BE123C] hover:bg-[#FFF7F9]"
+                      className="rounded-full border border-brand-border bg-white px-3 py-1 text-xs font-semibold text-brand-primary hover:bg-brand-surface-soft"
                     >
                       Mark Completed
                     </button>
@@ -302,7 +302,7 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
                     <button
                       type="button"
                       onClick={() => window.alert('MVP read-only: cancel booking')}
-                      className="rounded-full border border-pink-200 bg-white px-3 py-1 text-xs font-semibold text-[#BE123C] hover:bg-[#FFF7F9]"
+                      className="rounded-full border border-brand-border bg-white px-3 py-1 text-xs font-semibold text-brand-primary hover:bg-brand-surface-soft"
                     >
                       Cancel
                     </button>
@@ -310,7 +310,7 @@ export default function BookingsPage({ sortedBookings, safeMember }) {
                     <button
                       type="button"
                       onClick={() => window.alert('MVP read-only: booking detail modal')}
-                      className="rounded-full border border-pink-200 bg-[#FFF7F9] px-3 py-1 text-xs font-semibold text-slate-700 hover:bg-white"
+                      className="rounded-full border border-brand-border bg-brand-surface-soft px-3 py-1 text-xs font-semibold text-slate-700 hover:bg-white"
                     >
                       View detail
                     </button>

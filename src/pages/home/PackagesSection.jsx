@@ -18,17 +18,17 @@ export default function PackagesSection() {
         <p className="text-slate-500">Lagi cari paket apa?</p>
         <Link
           to="/packages"
-          className="text-[11px] font-semibold text-[#BE123C] hover:text-[#9D174D]"
+          className="text-[11px] font-semibold text-brand-primary hover:text-brand-primary-deep"
         >
           Lihat semua paket
         </Link>
       </div>
 
       <div className="relative">
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-10 bg-gradient-to-r from-[#FFF7F9] to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-[#FFF7F9] to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-10 bg-linear-to-r from-brand-surface-soft to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-linear-to-l from-brand-surface-soft to-transparent" />
 
-        <div className="flex gap-4 overflow-x-auto pb-2 snap-x snap-mandatory sm:gap-5">
+        <div className="flex max-w-full gap-4 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden snap-x snap-mandatory sm:gap-5">
           {packages.map((pkg) => (
             <Link key={pkg.id} to={`/packages/${pkg.id}`}>
               <MotionDiv
@@ -42,7 +42,7 @@ export default function PackagesSection() {
                   ease: [0.22, 1, 0.36, 1],
                 }}
                 whileHover={reducedMotion ? undefined : { y: -6, scale: 1.01 }}
-                className="group snap-start relative min-w-[230px] max-w-[280px] flex-none overflow-hidden rounded-3xl bg-slate-200 shadow-sm shadow-pink-100/70 ring-1 ring-pink-100 transition-all duration-300 ease-out hover:shadow-xl hover:shadow-pink-200/80 hover:ring-[#F9A8D4] sm:min-w-[270px] md:min-w-[300px]"
+                className="group snap-start relative min-w-[230px] max-w-[280px] flex-none overflow-hidden rounded-3xl bg-slate-200 shadow-[var(--brand-shadow-sm)] ring-1 ring-brand-border-subtle transition-all duration-300 ease-out hover:shadow-xl hover:shadow-[var(--brand-shadow-lg)] hover:ring-brand-ring sm:min-w-[270px] md:min-w-[300px]"
               >
                 <div
                   className="h-64 w-full bg-cover bg-center grayscale-15 sm:h-72"
@@ -52,7 +52,7 @@ export default function PackagesSection() {
 
                 <div className="pointer-events-none absolute inset-0 flex items-end p-4">
                   <div className="space-y-1">
-                    <p className="inline-flex rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-700 shadow-sm shadow-pink-100">
+                    <p className="inline-flex rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-700 shadow-sm shadow-[var(--brand-shadow-sm)]">
                       Paket favorit
                     </p>
                     <p className="text-sm font-semibold text-white sm:text-base">
@@ -62,7 +62,7 @@ export default function PackagesSection() {
                       {pkg.items.length} services • {pkg.duration}
                     </p>
                   </div>
-                  <div className="ml-auto flex h-8 w-8 items-center justify-center rounded-full bg-white/90 text-xs font-semibold text-slate-800 shadow-sm shadow-slate-900/20 group-hover:bg-[#BE123C] group-hover:text-white">
+                  <div className="ml-auto flex h-8 w-8 items-center justify-center rounded-full bg-white/90 text-xs font-semibold text-slate-800 shadow-sm shadow-slate-900/20 group-hover:bg-brand-primary group-hover:text-white">
                     →
                   </div>
                 </div>

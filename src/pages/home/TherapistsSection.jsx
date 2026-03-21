@@ -130,8 +130,8 @@ export default function TherapistsSection() {
       </p>
 
       <div className="relative">
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-1 w-10 bg-linear-to-r from-[#FFF7F9] to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-1 w-10 bg-linear-to-l from-[#FFF7F9] to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-1 w-10 bg-linear-to-r from-brand-surface-soft to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-1 w-10 bg-linear-to-l from-brand-surface-soft to-transparent" />
 
         <div
           ref={viewportRef}

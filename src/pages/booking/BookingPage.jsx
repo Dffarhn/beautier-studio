@@ -28,8 +28,8 @@ function BranchSelector() {
               onClick={() => setBranch(b)}
               className={`flex flex-col items-start rounded-lg border px-3 py-2 text-left text-xs sm:text-sm ${
                 active
-                  ? 'border-[#BE123C] bg-[#FFF7F9]'
-                  : 'border-pink-100 bg-white hover:border-[#BE123C]/60'
+                  ? 'border-brand-primary bg-brand-surface-soft'
+                  : 'border-brand-border-subtle bg-white hover:border-brand-primary/60'
               }`}
             >
               <span className="font-semibold text-slate-900">{b.name}</span>
@@ -61,8 +61,8 @@ function MostLovedServices() {
               key={svc.id}
               className={`flex flex-col rounded-xl border bg-white p-3 text-xs shadow-sm transition duration-200 ease-out ${
                 active
-                  ? 'border-[#BE123C]/50 shadow-pink-200/70 ring-1 ring-[#F9A8D4]/50'
-                  : 'border-pink-100 hover:-translate-y-0.5 hover:border-[#BE123C]/40 hover:shadow-pink-200/70'
+                  ? 'border-brand-primary/50 shadow-[var(--brand-shadow-md)] ring-1 ring-brand-ring/50'
+                  : 'border-brand-border-subtle hover:-translate-y-0.5 hover:border-brand-primary/40 hover:shadow-[var(--brand-shadow-md)]'
               }`}
             >
               <p className="font-semibold text-slate-900">{svc.name}</p>
@@ -80,8 +80,8 @@ function MostLovedServices() {
                 onClick={() => setService(svc)}
                 className={`mt-3 inline-flex items-center justify-center rounded-md px-3 py-1.5 text-[11px] font-semibold transition duration-150 ease-out ${
                   active
-                    ? 'bg-[#BE123C] text-white shadow-sm shadow-pink-300/60'
-                    : 'border border-slate-300 bg-white text-slate-800 hover:-translate-y-0.5 hover:border-[#BE123C] active:translate-y-0'
+                    ? 'bg-brand-primary text-white shadow-[var(--brand-shadow-md)]'
+                    : 'border border-slate-300 bg-white text-slate-800 hover:-translate-y-0.5 hover:border-brand-primary active:translate-y-0'
                 }`}
               >
                 {active ? 'Selected' : 'Select'}
@@ -102,10 +102,10 @@ function ServiceList() {
       <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
         Select a Service
       </p>
-      <div className="mt-2 rounded-lg border border-pink-100 bg-white px-3 py-2 text-xs text-slate-500">
+      <div className="mt-2 rounded-lg border border-brand-border-subtle bg-white px-3 py-2 text-xs text-slate-500">
         Search (dummy) – ketik apapun tidak memfilter dulu.
       </div>
-      <div className="mt-3 grid gap-px rounded-lg border border-pink-100 bg-pink-50 text-xs sm:text-sm">
+      <div className="mt-3 grid gap-px rounded-lg border border-brand-border-subtle bg-brand-surface-soft text-xs sm:text-sm">
         {bookingServices.map((svc) => {
           const active = selectedService?.id === svc.id
           return (
@@ -115,8 +115,8 @@ function ServiceList() {
               onClick={() => setService(svc)}
               className={`relative flex items-center justify-between gap-3 bg-white px-3 py-2 text-left transition duration-150 ease-out ${
                 active
-                  ? 'bg-[#FFF7F9] shadow-sm shadow-pink-200/60 ring-1 ring-inset ring-[#BE123C]/25 before:absolute before:left-0 before:top-0 before:h-full before:w-1 before:bg-linear-to-b before:from-[#BE123C] before:via-[#F472B6] before:to-[#F9A8D4]'
-                  : 'hover:-translate-y-0.5 hover:bg-[#FFF7F9]/60 hover:shadow-sm hover:shadow-pink-200/60 active:translate-y-0'
+                  ? 'bg-brand-surface-soft shadow-sm shadow-[var(--brand-shadow-sm)] ring-1 ring-inset ring-brand-primary/25 before:absolute before:left-0 before:top-0 before:h-full before:w-1 before:bg-linear-to-b before:from-brand-primary before:via-brand-gradient-mid before:to-brand-ring'
+                  : 'hover:-translate-y-0.5 hover:bg-brand-surface-soft/60 hover:shadow-sm hover:shadow-[var(--brand-shadow-sm)] active:translate-y-0'
               }`}
             >
               <div>
@@ -153,7 +153,7 @@ function TherapistSelector() {
       <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
         Select a Stylist / Therapist
       </p>
-      <div className="mt-3 grid gap-px rounded-lg border border-pink-100 bg-pink-50 text-xs sm:text-sm">
+      <div className="mt-3 grid gap-px rounded-lg border border-brand-border-subtle bg-brand-surface-soft text-xs sm:text-sm">
         <div className="flex items-center justify-between bg-white px-3 py-2">
           <div className="flex items-center gap-3">
             <div className="flex h-7 w-7 items-center justify-center rounded-full bg-slate-100 text-[11px] font-semibold text-slate-700">
@@ -174,15 +174,15 @@ function TherapistSelector() {
               onClick={() => setTherapist(t)}
               className={`relative flex items-center justify-between bg-white px-3 py-2 transition duration-150 ease-out ${
                 active
-                  ? 'bg-[#FFF7F9] shadow-sm shadow-pink-200/60 ring-1 ring-inset ring-[#BE123C]/25 before:absolute before:left-0 before:top-0 before:h-full before:w-1 before:bg-linear-to-b before:from-[#BE123C] before:via-[#F472B6] before:to-[#F9A8D4]'
-                  : 'hover:-translate-y-0.5 hover:bg-[#FFF7F9]/60 hover:shadow-sm hover:shadow-pink-200/60 active:translate-y-0'
+                  ? 'bg-brand-surface-soft shadow-sm shadow-[var(--brand-shadow-sm)] ring-1 ring-inset ring-brand-primary/25 before:absolute before:left-0 before:top-0 before:h-full before:w-1 before:bg-linear-to-b before:from-brand-primary before:via-brand-gradient-mid before:to-brand-ring'
+                  : 'hover:-translate-y-0.5 hover:bg-brand-surface-soft/60 hover:shadow-sm hover:shadow-[var(--brand-shadow-sm)] active:translate-y-0'
               }`}
             >
               <div className="flex items-center gap-3">
                 <div
                   className={`flex h-7 w-7 items-center justify-center rounded-full text-[11px] font-semibold ${
                     active
-                      ? 'bg-linear-to-br from-[#BE123C] to-[#9D174D] text-white'
+                      ? 'bg-linear-to-br from-brand-primary to-brand-primary-deep text-white'
                       : 'bg-slate-100 text-slate-700'
                   }`}
                 >
@@ -253,7 +253,7 @@ function DateTimeSelector() {
         Select Date and Time
       </p>
       <div className="mt-3 grid gap-4 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
-        <div className="rounded-xl border border-pink-100 bg-white p-3">
+        <div className="rounded-xl border border-brand-border-subtle bg-white p-3">
           <div className="flex items-center justify-between">
             <button
               type="button"
@@ -295,10 +295,10 @@ function DateTimeSelector() {
                 classes += ' bg-slate-200 text-slate-400 cursor-not-allowed'
               } else if (isSelected) {
                 classes +=
-                  ' bg-[#BE123C] text-white shadow-md shadow-pink-300/70 ring-2 ring-[#F9A8D4]/60 ring-offset-2 ring-offset-white'
+                  ' bg-brand-primary text-white shadow-[var(--brand-shadow-lg)] ring-2 ring-brand-ring/60 ring-offset-2 ring-offset-white'
               } else {
                 classes +=
-                  ' border border-slate-200 bg-white text-slate-700 hover:-translate-y-0.5 hover:bg-[#FFF7F9] hover:shadow-sm hover:shadow-pink-200/70 hover:border-[#BE123C]/40 active:translate-y-0'
+                  ' border border-slate-200 bg-white text-slate-700 hover:-translate-y-0.5 hover:bg-brand-surface-soft hover:shadow-sm hover:shadow-[var(--brand-shadow-md)] hover:border-brand-primary/40 active:translate-y-0'
               }
 
               return (
@@ -318,7 +318,7 @@ function DateTimeSelector() {
             Tanggal berwarna abu berarti slot penuh dan tidak bisa dipilih.
           </p>
         </div>
-        <div className="rounded-xl border border-pink-100 bg-white p-3">
+        <div className="rounded-xl border border-brand-border-subtle bg-white p-3">
           <p className="text-xs font-medium text-slate-700">Time Slots</p>
           <div className="mt-2 max-h-40 space-y-1 overflow-y-auto pr-1 text-xs">
             {timeSlots.map((slot) => {
@@ -334,8 +334,8 @@ function DateTimeSelector() {
                     disabled
                       ? 'bg-slate-50 text-slate-300 cursor-not-allowed'
                       : active
-                        ? 'bg-[#BE123C] text-white shadow-sm shadow-pink-300/60 ring-1 ring-[#F9A8D4]/60'
-                        : 'bg-slate-50 text-slate-700 transition duration-150 ease-out hover:-translate-y-0.5 hover:bg-[#FFF7F9] hover:shadow-sm hover:shadow-pink-200/70 active:translate-y-0'
+                        ? 'bg-brand-primary text-white shadow-[var(--brand-shadow-md)] ring-1 ring-brand-ring/60'
+                        : 'bg-slate-50 text-slate-700 transition duration-150 ease-out hover:-translate-y-0.5 hover:bg-brand-surface-soft hover:shadow-sm hover:shadow-[var(--brand-shadow-md)] active:translate-y-0'
                   }`}
                 >
                   <span>{slot}</span>
@@ -358,7 +358,7 @@ function SummaryBar() {
   }
 
   return (
-    <section className="mt-8 rounded-xl border border-pink-100 bg-[#FFF7F9] p-3 text-xs sm:text-sm">
+    <section className="mt-8 rounded-xl border border-brand-border-subtle bg-brand-surface-soft p-3 text-xs sm:text-sm">
       <p className="font-semibold text-slate-900">Booking Summary (dummy)</p>
       <div className="mt-2 grid gap-2 sm:grid-cols-2">
         <div>
@@ -399,9 +399,9 @@ function SummaryBar() {
 
 export default function BookingPage() {
   return (
-    <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
+    <div className="flex min-h-screen flex-col bg-brand-surface-soft">
       <Navbar />
-      <main className="mt-16 flex-1 border-b border-pink-100/40 bg-[#FFF7F9] py-10 sm:py-14">
+      <main className="mt-16 flex-1 border-b border-brand-border-subtle/60 bg-brand-surface-soft py-10 sm:py-14">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <BranchSelector />
           <MostLovedServices />

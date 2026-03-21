@@ -5,7 +5,7 @@ import TherapistsSection from '../home/TherapistsSection.jsx'
 
 export default function TherapistsPage() {
   return (
-    <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
+    <div className="flex min-h-screen flex-col bg-brand-surface-soft">
       <Navbar />
       <main className="mt-16 flex-1">
         <TherapistsSection />

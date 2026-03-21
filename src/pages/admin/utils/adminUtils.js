@@ -8,8 +8,8 @@ export function formatStatusPillClass(status) {
     return 'border-emerald-200 bg-emerald-50 text-emerald-700'
   }
   if (s.includes('scheduled') || s.includes('upcoming')) {
-    return 'border-pink-200 bg-[#FFF7F9] text-[#BE123C]'
+    return 'border-brand-border bg-brand-surface-soft text-brand-primary'
   }
-  return 'border-pink-100 bg-white text-slate-700'
+  return 'border-brand-border-subtle bg-white text-slate-700'
 }
 

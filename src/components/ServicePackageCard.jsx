@@ -12,7 +12,7 @@ export default function ServicePackageCard({
   to = '/booking',
 }) {
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white/95 shadow-sm shadow-pink-100/70 ring-1 ring-pink-100 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg hover:shadow-pink-200/80 hover:ring-[#F9A8D4]">
+    <article className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white/95 shadow-[var(--brand-shadow-sm)] ring-1 ring-brand-border-subtle transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg hover:shadow-[var(--brand-shadow-lg)] hover:ring-brand-ring">
       <div className="relative h-56 w-full overflow-hidden">
         <img
           src={image}
@@ -24,7 +24,7 @@ export default function ServicePackageCard({
 
         <div className="absolute left-4 top-4 flex flex-wrap gap-2">
           {recommended && (
-            <span className="inline-flex items-center rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-[#BE123C] shadow-sm shadow-pink-200/80">
+            <span className="inline-flex items-center rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-brand-primary shadow-[var(--brand-shadow-sm)]">
               Best Choice
             </span>
           )}
@@ -53,7 +53,7 @@ export default function ServicePackageCard({
           <ul className="space-y-1.5 text-xs text-slate-500 sm:text-sm">
             {items.map((item) => (
               <li key={item} className="flex items-start gap-2">
-                <span className="mt-1 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-[#F472B6]" />
+                <span className="mt-1 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-brand-gradient-mid" />
                 <span>{item}</span>
               </li>
             ))}
@@ -62,7 +62,7 @@ export default function ServicePackageCard({
 
         {bookedThisWeek && (
           <p className="text-xs font-medium text-slate-500">
-            <span className="text-[#BE123C]">{bookedThisWeek}</span> orang
+            <span className="text-brand-primary">{bookedThisWeek}</span> orang
             booking minggu ini
           </p>
         )}
@@ -72,14 +72,14 @@ export default function ServicePackageCard({
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
               Mulai dari
             </p>
-            <p className="text-xl font-semibold text-[#BE123C] sm:text-2xl">
+            <p className="text-xl font-semibold text-brand-primary sm:text-2xl">
               Rp {price.toLocaleString('id-ID')}
             </p>
           </div>
 
           <Link
             to={to}
-            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-5 py-2 text-xs font-semibold text-white shadow-sm shadow-pink-300/70 transition-all duration-200 ease-out hover:translate-y-px hover:brightness-110 hover:shadow-md hover:shadow-pink-300/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-white active:scale-95"
+            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-5 py-2 text-xs font-semibold text-white shadow-sm shadow-[var(--brand-shadow-md)] transition-all duration-200 ease-out hover:translate-y-px hover:brightness-110 hover:shadow-md hover:shadow-[var(--brand-shadow-lg)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-white active:scale-95"
           >
             Book paket
           </Link>

@@ -436,10 +436,10 @@ export default function AdminPage() {
     ADMIN_PAGE_TITLES[activePage] || 'Admin'
 
   return (
-    <div className="flex min-h-screen flex-col bg-[color:var(--brand-base-2)]">
-      <header className="sticky top-0 z-40 flex items-center justify-between gap-3 border-b border-pink-100/60 bg-[#FFF7F9]/95 px-3 py-3 backdrop-blur-md lg:hidden">
+    <div className="flex min-h-screen flex-col bg-brand-base-2">
+      <header className="sticky top-0 z-40 flex items-center justify-between gap-3 border-b border-brand-border-subtle/70 bg-brand-surface-soft/95 px-3 py-3 backdrop-blur-md lg:hidden">
         <div className="min-w-0">
-          <p className="text-xs font-semibold uppercase tracking-wide text-[#BE123C]">
+          <p className="text-xs font-semibold uppercase tracking-wide text-brand-primary">
             Admin
           </p>
           <p className="truncate text-sm font-semibold text-slate-900">
@@ -451,7 +451,7 @@ export default function AdminPage() {
           aria-expanded={adminNavOpen}
           aria-controls="admin-mobile-drawer-nav"
           onClick={() => setAdminNavOpen((open) => !open)}
-          className="inline-flex h-10 shrink-0 items-center justify-center rounded-full border border-pink-200 bg-white/80 px-4 text-sm font-semibold text-slate-800 shadow-sm transition hover:border-[#BE123C]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2"
+          className="inline-flex h-10 shrink-0 items-center justify-center rounded-full border border-brand-border bg-white/80 px-4 text-sm font-semibold text-slate-800 shadow-sm transition hover:border-brand-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2"
         >
           {adminNavOpen ? 'Close' : 'Menu'}
         </button>
@@ -525,11 +525,11 @@ export default function AdminPage() {
             role="dialog"
             aria-modal="true"
             aria-label="Admin navigation menu"
-            className="absolute left-0 top-0 flex h-full w-80 max-w-[85vw] flex-col gap-4 overflow-hidden rounded-r-3xl border border-pink-100/60 bg-[#FFF7F9]/98 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] shadow-xl shadow-pink-200/30 backdrop-blur-md"
+            className="absolute left-0 top-0 flex h-full w-80 max-w-[85vw] flex-col gap-4 overflow-hidden rounded-r-3xl border border-brand-border-subtle/70 bg-brand-surface-soft/98 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] shadow-[var(--brand-shadow-lg)] backdrop-blur-md"
           >
-            <div className="flex items-center justify-between gap-2 border-b border-pink-100/60 pb-3">
+            <div className="flex items-center justify-between gap-2 border-b border-brand-border-subtle/70 pb-3">
               <div className="min-w-0">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
                   Admin Dummy
                 </p>
                 <p className="text-sm font-semibold text-slate-900">Menu</p>
@@ -538,7 +538,7 @@ export default function AdminPage() {
                 type="button"
                 onClick={() => setAdminNavOpen(false)}
                 aria-label="Close menu"
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-pink-200 bg-white/80 text-slate-700 transition hover:border-[#BE123C]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4]"
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-brand-border bg-white/80 text-slate-700 transition hover:border-brand-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring"
               >
                 <svg
                   className="h-5 w-5"
@@ -568,7 +568,7 @@ export default function AdminPage() {
                 setAdminNavOpen(false)
                 handleAdminLogout()
               }}
-              className="mt-auto w-full rounded-xl border border-pink-200 bg-white/70 px-3 py-2 text-sm font-semibold text-[#BE123C] shadow-sm transition hover:bg-[#FFF7F9]"
+              className="mt-auto w-full rounded-xl border border-brand-border bg-white/70 px-3 py-2 text-sm font-semibold text-brand-primary shadow-sm transition hover:bg-brand-surface-soft"
             >
               Logout Admin
             </button>

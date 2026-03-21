@@ -19,9 +19,9 @@ export default function TherapistCard({
     skills.length > 0 ? skills.join(', ') : specialization
 
   return (
-    <article className="group flex h-full flex-col rounded-2xl border border-slate-100 bg-white p-5 shadow-sm shadow-pink-100/60 transition-all duration-300 ease-out hover:border-pink-200 hover:shadow-lg hover:shadow-pink-200/90">
+    <article className="group flex h-full flex-col rounded-2xl border border-slate-100 bg-white p-5 shadow-[var(--brand-shadow-sm)] transition-all duration-300 ease-out hover:border-brand-border hover:shadow-lg hover:shadow-[var(--brand-shadow-lg)]">
       <div className="flex items-center gap-4">
-        <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full bg-pink-50 ring-2 ring-pink-100 transition-transform duration-300 ease-out group-hover:scale-105 group-hover:ring-pink-200">
+        <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full bg-brand-surface-soft ring-2 ring-brand-border-subtle transition-transform duration-300 ease-out group-hover:scale-105 group-hover:ring-brand-border">
           <img
             src={avatar}
             alt={name}
@@ -33,7 +33,7 @@ export default function TherapistCard({
           <h3 className="text-sm font-semibold tracking-tight text-slate-900 sm:text-base">
             {name}
           </h3>
-          <p className="text-xs font-medium text-[#BE123C] sm:text-sm">
+          <p className="text-xs font-medium text-brand-primary sm:text-sm">
             {specialization}
           </p>
           <div className="flex flex-wrap items-center gap-2 text-[11px] text-slate-500">
@@ -68,7 +68,7 @@ export default function TherapistCard({
         {id ? (
           <Link
             to={`/therapists/${id}`}
-            className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#BE123C] underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-white"
+            className="inline-flex items-center gap-1 text-[11px] font-semibold text-brand-primary underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-white"
           >
             <span>Lihat profil</span>
             <span>→</span>

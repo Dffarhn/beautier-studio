@@ -257,10 +257,10 @@ export default function MemberPage({ safeMember }) {
   return (
     <div className="space-y-6">
       {/* Tier management */}
-      <div className="rounded-3xl border border-pink-100/60 bg-white/70 p-6 backdrop-blur">
+      <div className="rounded-3xl border border-brand-border-subtle/70 bg-white/70 p-6 backdrop-blur">
         <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
               Member Types
             </p>
             <h1 className="mt-1 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
@@ -274,7 +274,7 @@ export default function MemberPage({ safeMember }) {
           <button
             type="button"
             onClick={handleStartAdd}
-            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110"
+            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110"
           >
             + Add Tier
           </button>
@@ -283,7 +283,7 @@ export default function MemberPage({ safeMember }) {
 
       <div className="grid gap-4 lg:grid-cols-[1fr_0.9fr]">
         {/* List */}
-        <div className="rounded-3xl border border-pink-100 bg-white p-5">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-5">
           <h2 className="text-lg font-semibold text-slate-900">Daftar Tier</h2>
           <p className="mt-1 text-sm text-slate-600">
             {tiers.length} tier tersimpan
@@ -291,18 +291,18 @@ export default function MemberPage({ safeMember }) {
 
           <div className="mt-5 space-y-3">
             {tiers.length === 0 ? (
-              <div className="rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4 text-sm text-slate-600">
+              <div className="rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4 text-sm text-slate-600">
                 Belum ada tier member.
               </div>
             ) : (
               tiers.map((t) => (
                 <div
                   key={t.id}
-                  className="flex flex-col gap-3 rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4 sm:flex-row sm:items-start sm:justify-between"
+                  className="flex flex-col gap-3 rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4 sm:flex-row sm:items-start sm:justify-between"
                 >
                   <div className="min-w-0">
                     <p className="text-sm font-semibold text-slate-900">{t.name}</p>
-                    <p className="mt-1 text-xs font-semibold text-[#BE123C]">
+                    <p className="mt-1 text-xs font-semibold text-brand-primary">
                       Default points: {Number(t.defaultPoints ?? 0)}
                     </p>
                     {t.description && (
@@ -316,14 +316,14 @@ export default function MemberPage({ safeMember }) {
                     <button
                       type="button"
                       onClick={() => handleStartEdit(t.id)}
-                      className="rounded-full border border-pink-200 bg-white px-3 py-1 text-xs font-semibold text-[#BE123C] hover:bg-[#FFF7F9]"
+                      className="rounded-full border border-brand-border bg-white px-3 py-1 text-xs font-semibold text-brand-primary hover:bg-brand-surface-soft"
                     >
                       Edit
                     </button>
                     <button
                       type="button"
                       onClick={() => handleDeleteTier(t.id)}
-                      className="rounded-full border border-pink-200 bg-white px-3 py-1 text-xs font-semibold text-[#BE123C] hover:bg-[#FFF7F9]"
+                      className="rounded-full border border-brand-border bg-white px-3 py-1 text-xs font-semibold text-brand-primary hover:bg-brand-surface-soft"
                     >
                       Delete
                     </button>
@@ -335,7 +335,7 @@ export default function MemberPage({ safeMember }) {
         </div>
 
         {/* Form */}
-        <div className="rounded-3xl border border-pink-100 bg-white p-5">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-5">
           <h2 className="text-lg font-semibold text-slate-900">
             {editingTierId ? 'Edit Tier' : 'Create Tier'}
           </h2>
@@ -349,7 +349,7 @@ export default function MemberPage({ safeMember }) {
               <input
                 value={tierName}
                 onChange={(e) => setTierName(e.target.value)}
-                className="mt-2 w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                 placeholder="Contoh: Gold, Premium, Silver..."
               />
             </label>
@@ -363,7 +363,7 @@ export default function MemberPage({ safeMember }) {
                 min={0}
                 value={tierDefaultPoints}
                 onChange={(e) => setTierDefaultPoints(Number(e.target.value))}
-                className="mt-2 w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
               />
             </label>
 
@@ -375,7 +375,7 @@ export default function MemberPage({ safeMember }) {
                 value={tierDescription}
                 onChange={(e) => setTierDescription(e.target.value)}
                 rows={4}
-                className="mt-2 w-full resize-none rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="mt-2 w-full resize-none rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                 placeholder="Benefit / catatan tier (dummy)."
               />
             </label>
@@ -384,7 +384,7 @@ export default function MemberPage({ safeMember }) {
               <button
                 type="button"
                 onClick={handleSaveTier}
-                className="inline-flex flex-1 items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110 disabled:opacity-60"
+                className="inline-flex flex-1 items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110 disabled:opacity-60"
               >
                 {editingTierId ? 'Update Tier' : 'Add Tier'}
               </button>
@@ -392,7 +392,7 @@ export default function MemberPage({ safeMember }) {
               <button
                 type="button"
                 onClick={handleStartAdd}
-                className="inline-flex flex-1 items-center justify-center rounded-full border border-pink-200 bg-white px-4 py-2 text-sm font-semibold text-[#BE123C] hover:bg-[#FFF7F9]"
+                className="inline-flex flex-1 items-center justify-center rounded-full border border-brand-border bg-white px-4 py-2 text-sm font-semibold text-brand-primary hover:bg-brand-surface-soft"
               >
                 Reset
               </button>
@@ -402,7 +402,7 @@ export default function MemberPage({ safeMember }) {
       </div>
 
       {/* Assign tier to dummy users */}
-      <div className="rounded-3xl border border-pink-100 bg-white p-5">
+      <div className="rounded-3xl border border-brand-border-subtle bg-white p-5">
         <h2 className="text-lg font-semibold text-slate-900">
           Assign Tier ke Dummy Users
         </h2>
@@ -410,7 +410,7 @@ export default function MemberPage({ safeMember }) {
           Pilih jenis member (tier) untuk setiap user dummy. Saat user itu login dummy, tier-nya mengikuti pilihan ini.
         </p>
 
-        <div className="mt-4 rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4">
+        <div className="mt-4 rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Search by name
           </p>
@@ -418,7 +418,7 @@ export default function MemberPage({ safeMember }) {
             value={memberSearch}
             onChange={(e) => setMemberSearch(e.target.value)}
             placeholder="Cari: nama user (Andini, Bima, ...)"
-            className="mt-2 w-full rounded-xl border border-pink-100 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+            className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
           />
 
           <p className="mt-2 text-xs font-semibold text-slate-600">
@@ -428,7 +428,7 @@ export default function MemberPage({ safeMember }) {
           <button
             type="button"
             onClick={() => setMemberSearch('')}
-            className="mt-2 inline-flex items-center justify-center rounded-xl border border-pink-200 bg-white px-3 py-1.5 text-xs font-semibold text-[#BE123C] hover:bg-[#FFF7F9]"
+            className="mt-2 inline-flex items-center justify-center rounded-xl border border-brand-border bg-white px-3 py-1.5 text-xs font-semibold text-brand-primary hover:bg-brand-surface-soft"
           >
             Reset
           </button>
@@ -442,11 +442,11 @@ export default function MemberPage({ safeMember }) {
             return (
               <div
                 key={u.id}
-                className="flex flex-col gap-3 rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4 sm:flex-row sm:items-center sm:justify-between"
+                className="flex flex-col gap-3 rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4 sm:flex-row sm:items-center sm:justify-between"
               >
                 <div className="min-w-0">
                   <p className="text-sm font-semibold text-slate-900">{u.name}</p>
-                  <p className="mt-1 text-xs font-semibold text-[#BE123C]">
+                  <p className="mt-1 text-xs font-semibold text-brand-primary">
                     {u.memberId} • Current: {chosenTier?.name || '-'}
                   </p>
                   <p className="mt-1 text-xs text-slate-600">
@@ -467,7 +467,7 @@ export default function MemberPage({ safeMember }) {
                         [u.memberId]: nextId,
                       }))
                     }}
-                    className="mt-2 w-full rounded-xl border border-pink-100 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                    className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                   >
                     {tiers.map((t) => (
                       <option key={t.id} value={t.id}>
@@ -485,7 +485,7 @@ export default function MemberPage({ safeMember }) {
           <button
             type="button"
             onClick={handleSaveAssignments}
-            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-6 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110"
+            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-6 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110"
           >
             Save Assignments
           </button>

@@ -2,12 +2,12 @@ export default function Footer() {
   return (
     <footer
       id="contact"
-      className="border-t border-(--brand-base-3)/60 bg-white/90 py-10 text-slate-700"
+      className="border-t border-brand-base-3/60 bg-white/90 py-10 text-slate-700"
     >
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 sm:px-6 md:flex-row md:justify-between lg:px-8">
         <div className="max-w-sm space-y-3">
           <div className="flex items-center gap-2">
-            <div className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full bg-(--brand-base-2) shadow-sm shadow-pink-200/80 ring-1 ring-(--brand-base-3)/60">
+            <div className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full bg-brand-base-2 shadow-[var(--brand-shadow-sm)] ring-1 ring-brand-base-3/60">
               <img
                 src="/logo.png"
                 alt="Beautier Studio logo"
@@ -31,22 +31,22 @@ export default function Footer() {
             </p>
             <ul className="mt-3 space-y-2">
               <li>
-                <a href="#hero" className="hover:text-[#BE123C]">
+                <a href="#hero" className="hover:text-brand-primary">
                   Home
                 </a>
               </li>
               <li>
-                <a href="#services" className="hover:text-[#BE123C]">
+                <a href="#services" className="hover:text-brand-primary">
                   Services
                 </a>
               </li>
               <li>
-                <a href="#therapists" className="hover:text-[#BE123C]">
+                <a href="#therapists" className="hover:text-brand-primary">
                   Therapist
                 </a>
               </li>
               <li>
-                <a href="#packages" className="hover:text-[#BE123C]">
+                <a href="#packages" className="hover:text-brand-primary">
                   Booking
                 </a>
               </li>
@@ -61,7 +61,7 @@ export default function Footer() {
               <li>
                 <a
                   href="tel:02112345678"
-                  className="transition hover:text-[#BE123C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2"
+                  className="transition hover:text-brand-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2"
                 >
                   Phone: 021-1234-5678
                 </a>
@@ -71,7 +71,7 @@ export default function Footer() {
                   href="https://wa.me/6281234567890"
                   target="_blank"
                   rel="noreferrer"
-                  className="transition hover:text-[#BE123C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2"
+                  className="transition hover:text-brand-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2"
                 >
                   WhatsApp: 0812-3456-7890
                 </a>
@@ -86,12 +86,12 @@ export default function Footer() {
             </p>
             <ul className="mt-3 space-y-2">
               <li>
-                <a href="#" className="hover:text-[#BE123C]">
+                <a href="#" className="hover:text-brand-primary">
                   Instagram
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-[#BE123C]">
+                <a href="#" className="hover:text-brand-primary">
                   TikTok
                 </a>
               </li>

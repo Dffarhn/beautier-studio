@@ -1,10 +1,39 @@
 @import "tailwindcss";
 
 :root {
-  /* Beautier Studio base palette */
+  /* Beautier Studio — base palette (source of truth) */
   --brand-base-1: #f3c495;
   --brand-base-2: #ffe4c0;
   --brand-base-3: #beb1a5;
+
+  /* Semantic tokens derived from base palette */
+  --brand-surface-soft: color-mix(in srgb, var(--brand-base-2) 42%, white);
+  --brand-primary: color-mix(in srgb, var(--brand-base-3) 38%, #4a3328);
+  --brand-primary-deep: color-mix(in srgb, var(--brand-base-3) 52%, #1d1410);
+  --brand-ring: color-mix(in srgb, var(--brand-base-1) 42%, white);
+  --brand-gradient-mid: color-mix(in srgb, var(--brand-base-1) 48%, var(--brand-base-3));
+  --brand-border-subtle: color-mix(in srgb, var(--brand-base-3) 18%, white 82%);
+  --brand-border: color-mix(in srgb, var(--brand-base-3) 32%, white 68%);
+
+  --brand-hero-glow-soft: color-mix(in srgb, var(--brand-base-1) 50%, transparent);
+  --brand-hero-glow-deep: color-mix(in srgb, var(--brand-primary) 35%, transparent);
+
+  --brand-shadow-sm: 0 1px 2px color-mix(in srgb, var(--brand-base-3) 12%, transparent);
+  --brand-shadow-md: 0 4px 14px color-mix(in srgb, var(--brand-base-3) 14%, transparent);
+  --brand-shadow-lg: 0 12px 32px color-mix(in srgb, var(--brand-base-3) 12%, transparent);
+}
+
+@theme inline {
+  --color-brand-base-1: var(--brand-base-1);
+  --color-brand-base-2: var(--brand-base-2);
+  --color-brand-base-3: var(--brand-base-3);
+  --color-brand-surface-soft: var(--brand-surface-soft);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-deep: var(--brand-primary-deep);
+  --color-brand-ring: var(--brand-ring);
+  --color-brand-gradient-mid: var(--brand-gradient-mid);
+  --color-brand-border-subtle: var(--brand-border-subtle);
+  --color-brand-border: var(--brand-border);
 }
 
 html {

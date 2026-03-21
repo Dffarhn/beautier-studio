@@ -34,7 +34,7 @@ export default function ServicesSection() {
                 ease: [0.22, 1, 0.36, 1],
               }}
               whileHover={reducedMotion ? undefined : { y: -6, scale: 1.01 }}
-              className="group relative aspect-4/5 overflow-hidden rounded-xl bg-pink-50 shadow-sm shadow-pink-100/70 ring-1 ring-pink-100 transition hover:shadow-md hover:shadow-pink-200/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-[#FFF7F9] sm:rounded-2xl"
+              className="group relative aspect-4/5 overflow-hidden rounded-xl bg-brand-surface-soft shadow-[var(--brand-shadow-sm)] ring-1 ring-brand-border-subtle transition hover:shadow-[var(--brand-shadow-md)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-brand-surface-soft sm:rounded-2xl"
             >
               <img
                 src={service.image}

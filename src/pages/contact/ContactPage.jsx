@@ -4,13 +4,13 @@ import FloatingWhatsAppButton from '../home/FloatingWhatsAppButton.jsx'
 
 export default function ContactPage() {
   return (
-    <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
+    <div className="flex min-h-screen flex-col bg-brand-surface-soft">
       <Navbar />
       <main className="mt-16 flex-1">
-        <section className="border-b border-pink-100/40 bg-[#FFF7F9] py-16 sm:py-20 lg:py-24">
+        <section className="border-b border-brand-border-subtle/60 bg-brand-surface-soft py-16 sm:py-20 lg:py-24">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl space-y-3">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-primary">
                 Contact
               </p>
               <h1 className="text-balance text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">

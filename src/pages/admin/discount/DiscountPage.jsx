@@ -291,7 +291,7 @@ export default function DiscountPage() {
 
   return (
     <div className="space-y-6">
-      <div className="rounded-3xl border border-pink-100/60 bg-white/70 p-6 backdrop-blur">
+      <div className="rounded-3xl border border-brand-border-subtle/70 bg-white/70 p-6 backdrop-blur">
         <h1 className="text-2xl font-semibold text-slate-900">
           Discounts Management (Dummy)
         </h1>
@@ -303,10 +303,10 @@ export default function DiscountPage() {
 
       <div className="grid gap-4 lg:grid-cols-[1fr_0.9fr]">
         {/* FORM */}
-        <div className="rounded-3xl border border-pink-100 bg-white p-5">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-5">
           <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
             <div>
-              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
                 {editingId ? 'Edit Discount' : 'Add Discount'}
               </p>
               <h2 className="mt-1 text-lg font-semibold text-slate-900">
@@ -317,14 +317,14 @@ export default function DiscountPage() {
               <button
                 type="button"
                 onClick={handleStartAdd}
-                className="rounded-full border border-pink-200 bg-white px-4 py-2 text-sm font-semibold text-[#BE123C] hover:bg-[#FFF7F9]"
+                className="rounded-full border border-brand-border bg-white px-4 py-2 text-sm font-semibold text-brand-primary hover:bg-brand-surface-soft"
               >
                 Reset
               </button>
               <button
                 type="button"
                 onClick={handleSave}
-                className="rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110"
+                className="rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110"
               >
                 {editingId ? 'Save Changes' : '+ Add Discount'}
               </button>
@@ -339,7 +339,7 @@ export default function DiscountPage() {
               <input
                 value={discountName}
                 onChange={(e) => setDiscountName(e.target.value)}
-                className="mt-2 w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                 placeholder="mis. Ramadan %15"
               />
             </label>
@@ -352,7 +352,7 @@ export default function DiscountPage() {
                 <select
                   value={discountType}
                   onChange={(e) => setDiscountType(e.target.value)}
-                  className="mt-2 w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                  className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                 >
                   <option value="percent">Persen (%)</option>
                   <option value="nominal">Nominal (Rp)</option>
@@ -367,7 +367,7 @@ export default function DiscountPage() {
                   type="number"
                   value={discountValue}
                   onChange={(e) => setDiscountValue(e.target.value)}
-                  className="mt-2 w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                  className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                 />
               </label>
             </div>
@@ -380,7 +380,7 @@ export default function DiscountPage() {
                 type="number"
                 value={minTransaction}
                 onChange={(e) => setMinTransaction(e.target.value)}
-                className="mt-2 w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
               />
             </label>
 
@@ -393,7 +393,7 @@ export default function DiscountPage() {
                   type="date"
                   value={validFrom}
                   onChange={(e) => setValidFrom(e.target.value)}
-                  className="mt-2 w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                  className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                 />
               </label>
 
@@ -405,12 +405,12 @@ export default function DiscountPage() {
                   type="date"
                   value={validTo}
                   onChange={(e) => setValidTo(e.target.value)}
-                  className="mt-2 w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                  className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                 />
               </label>
             </div>
 
-            <div className="rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4">
+            <div className="rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4">
               <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
                 Tier yang boleh pakai
               </p>
@@ -424,8 +424,8 @@ export default function DiscountPage() {
                       onClick={() => toggleTier(t.id)}
                       className={`rounded-full border px-3 py-1 text-sm font-semibold transition ${
                         checked
-                          ? 'border-[#BE123C] bg-[#FFF7F9] text-[#BE123C]'
-                          : 'border-pink-200 bg-white/70 text-slate-700 hover:bg-white'
+                          ? 'border-brand-primary bg-brand-surface-soft text-brand-primary'
+                          : 'border-brand-border bg-white/70 text-slate-700 hover:bg-white'
                       }`}
                       aria-pressed={checked}
                     >
@@ -442,7 +442,7 @@ export default function DiscountPage() {
         </div>
 
         {/* LIST */}
-        <div className="rounded-3xl border border-pink-100 bg-white p-5">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-5">
           <div className="flex items-center justify-between gap-3">
             <div>
               <h2 className="text-lg font-semibold text-slate-900">Daftar Discounts</h2>
@@ -459,7 +459,7 @@ export default function DiscountPage() {
 
           <div className="mt-4 space-y-3">
             {sortedDiscounts.length === 0 ? (
-              <div className="rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4 text-sm text-slate-600">
+              <div className="rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4 text-sm text-slate-600">
                 Belum ada discount. Tambahkan di panel kiri.
               </div>
             ) : (
@@ -469,7 +469,7 @@ export default function DiscountPage() {
                   status === 'Active'
                     ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
                     : status === 'Upcoming'
-                      ? 'border-pink-200 bg-[#FFF7F9] text-[#BE123C]'
+                      ? 'border-brand-border bg-brand-surface-soft text-brand-primary'
                       : 'border-slate-200 bg-white text-slate-700'
 
                 const applies = (d.tierIds || [])
@@ -479,7 +479,7 @@ export default function DiscountPage() {
                 return (
                   <div
                     key={d.id}
-                    className="rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4"
+                    className="rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div className="min-w-0">
@@ -509,14 +509,14 @@ export default function DiscountPage() {
                         <button
                           type="button"
                           onClick={() => handleStartEdit(d.id)}
-                          className="rounded-full border border-pink-200 bg-white px-3 py-1 text-[11px] font-semibold text-[#BE123C] hover:bg-white"
+                          className="rounded-full border border-brand-border bg-white px-3 py-1 text-[11px] font-semibold text-brand-primary hover:bg-white"
                         >
                           Edit
                         </button>
                         <button
                           type="button"
                           onClick={() => handleDelete(d.id)}
-                          className="rounded-full border border-pink-200 bg-white px-3 py-1 text-[11px] font-semibold text-[#BE123C] hover:bg-white"
+                          className="rounded-full border border-brand-border bg-white px-3 py-1 text-[11px] font-semibold text-brand-primary hover:bg-white"
                         >
                           Delete
                         </button>

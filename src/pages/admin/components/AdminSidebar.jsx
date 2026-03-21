@@ -2,10 +2,10 @@ import AdminNavLinks from './AdminNavLinks.jsx'
 
 export default function AdminSidebar({ onLogout }) {
   return (
-    <aside className="sticky top-4 hidden h-fit w-[260px] shrink-0 flex-col gap-6 rounded-3xl border border-pink-100/60 bg-white/70 p-4 backdrop-blur lg:flex lg:flex-col">
+    <aside className="sticky top-4 hidden h-fit w-[260px] shrink-0 flex-col gap-6 rounded-3xl border border-brand-border-subtle/70 bg-white/70 p-4 backdrop-blur lg:flex lg:flex-col">
       <div>
         <div className="flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center overflow-hidden rounded-2xl bg-[#FFF7F9] ring-1 ring-pink-100">
+          <div className="flex h-12 w-12 items-center justify-center overflow-hidden rounded-2xl bg-brand-surface-soft ring-1 ring-brand-border-subtle">
             <img
               src="/logo.png"
               alt="Logo"
@@ -14,7 +14,7 @@ export default function AdminSidebar({ onLogout }) {
           </div>
 
           <div className="min-w-0">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
               Admin Dummy
             </p>
             <p className="mt-1 text-sm font-semibold text-slate-900">
@@ -32,7 +32,7 @@ export default function AdminSidebar({ onLogout }) {
         <button
           type="button"
           onClick={onLogout}
-          className="w-full rounded-xl border border-pink-200 bg-white/70 px-3 py-2 text-sm font-semibold text-[#BE123C] shadow-sm transition hover:bg-[#FFF7F9]"
+          className="w-full rounded-xl border border-brand-border bg-white/70 px-3 py-2 text-sm font-semibold text-brand-primary shadow-sm transition hover:bg-brand-surface-soft"
         >
           Logout Admin
         </button>

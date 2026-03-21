@@ -10,20 +10,20 @@ export default function Section({
     tone === 'surface'
       ? 'bg-white/70'
       : tone === 'rose'
-        ? 'bg-[#FDF2F8]'
+        ? 'bg-[color-mix(in_srgb,var(--brand-base-1)_10%,var(--brand-base-2)_90%)]'
         : tone === 'muted'
           ? 'bg-slate-50'
-          : 'bg-[#FFF7F9]'
+          : 'bg-brand-surface-soft'
 
   return (
     <section
       id={id}
-      className={`scroll-mt-20 border-b border-pink-100/40 ${toneClass} py-16 sm:py-20 lg:py-24`}
+      className={`scroll-mt-20 border-b border-brand-border-subtle/60 ${toneClass} py-16 sm:py-20 lg:py-24`}
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl space-y-3">
           {eyebrow && (
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-primary">
               {eyebrow}
             </p>
           )}

@@ -52,17 +52,17 @@ function TestimonialCard({ item, widthPx }) {
   const { _marqueeKey: _k, ...t } = item
   return (
     <article
-      className="relative shrink-0 overflow-hidden rounded-2xl border border-pink-100/70 bg-white/95 p-5 shadow-sm shadow-pink-100/60"
+      className="relative shrink-0 overflow-hidden rounded-2xl border border-brand-border-subtle/70 bg-white/95 p-5 shadow-[var(--brand-shadow-sm)]"
       style={{
         width: widthPx,
         flex: `0 0 ${widthPx}px`,
       }}
     >
-      <div className="pointer-events-none absolute -left-8 -top-10 h-24 w-24 rounded-full bg-[#BE123C]/10 blur-2xl" />
+      <div className="pointer-events-none absolute -left-8 -top-10 h-24 w-24 rounded-full bg-brand-primary/10 blur-2xl" />
       <div className="relative">
         <div className="flex items-center justify-between gap-3">
           <Stars rating={t.rating} />
-          <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
             Verified
           </span>
         </div>
@@ -70,8 +70,8 @@ function TestimonialCard({ item, widthPx }) {
         <p className="mt-4 text-sm leading-relaxed text-slate-700">“{t.quote}”</p>
 
         <div className="mt-4 flex items-center gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FFF7F9] ring-1 ring-pink-100">
-            <span className="text-xs font-semibold text-[#BE123C]">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-surface-soft ring-1 ring-brand-border-subtle">
+            <span className="text-xs font-semibold text-brand-primary">
               {t.name.trim().slice(0, 1).toUpperCase()}
             </span>
           </div>

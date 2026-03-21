@@ -145,7 +145,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-[60] border-b border-[color:var(--brand-base-3)]/60 bg-[color:var(--brand-base-2)]/70 backdrop-blur-md">
+      <header className="fixed inset-x-0 top-0 z-[60] border-b border-brand-base-3/60 bg-brand-base-2/70 backdrop-blur-md">
         <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <div className="flex items-center gap-2">
           <button
@@ -156,7 +156,7 @@ export default function Navbar() {
             }}
             aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileMenuOpen}
-            className="relative z-[70] inline-flex h-10 w-10 items-center justify-center rounded-full border border-[color:var(--brand-base-3)]/70 bg-white/70 backdrop-blur transition hover:border-[#BE123C]/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--brand-base-2)] md:hidden"
+            className="relative z-[70] inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-base-3/70 bg-white/70 backdrop-blur transition hover:border-brand-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-brand-base-2 md:hidden"
           >
             {mobileMenuOpen ? (
               <svg
@@ -187,7 +187,7 @@ export default function Navbar() {
             )}
           </button>
 
-          <div className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full bg-[color:var(--brand-base-2)] shadow-sm shadow-pink-200/80 ring-1 ring-[color:var(--brand-base-3)]/60">
+          <div className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full bg-brand-base-2 shadow-[var(--brand-shadow-sm)] ring-1 ring-[color:var(--brand-base-3)]/60">
             <img
               src="/logo.png"
               alt="Beautier Studio logo"
@@ -209,7 +209,7 @@ export default function Navbar() {
           <NavLink
             to="/"
             className={({ isActive }) =>
-              `transition-colors ${isActive ? 'text-[#BE123C]' : 'hover:text-[#BE123C]'}`
+              `transition-colors ${isActive ? 'text-brand-primary' : 'hover:text-brand-primary'}`
             }
           >
             Home
@@ -217,7 +217,7 @@ export default function Navbar() {
           <NavLink
             to="/services"
             className={({ isActive }) =>
-              `transition-colors ${isActive ? 'text-[#BE123C]' : 'hover:text-[#BE123C]'}`
+              `transition-colors ${isActive ? 'text-brand-primary' : 'hover:text-brand-primary'}`
             }
           >
             Services
@@ -225,7 +225,7 @@ export default function Navbar() {
           <NavLink
             to="/packages"
             className={({ isActive }) =>
-              `transition-colors ${isActive ? 'text-[#BE123C]' : 'hover:text-[#BE123C]'}`
+              `transition-colors ${isActive ? 'text-brand-primary' : 'hover:text-brand-primary'}`
             }
           >
             Packages
@@ -233,7 +233,7 @@ export default function Navbar() {
           <NavLink
             to="/therapists"
             className={({ isActive }) =>
-              `transition-colors ${isActive ? 'text-[#BE123C]' : 'hover:text-[#BE123C]'}`
+              `transition-colors ${isActive ? 'text-brand-primary' : 'hover:text-brand-primary'}`
             }
           >
             Therapist
@@ -241,7 +241,7 @@ export default function Navbar() {
           <NavLink
             to="/contact"
             className={({ isActive }) =>
-              `transition-colors ${isActive ? 'text-[#BE123C]' : 'hover:text-[#BE123C]'}`
+              `transition-colors ${isActive ? 'text-brand-primary' : 'hover:text-brand-primary'}`
             }
           >
             Contact
@@ -251,7 +251,7 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           <NavLink
             to="/booking"
-            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-[#FFF7F9]"
+            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-brand-surface-soft"
           >
             Book Now
           </NavLink>
@@ -261,7 +261,7 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={handleAdminLogout}
-                className="inline-flex items-center justify-center rounded-full border border-[color:var(--brand-base-3)]/70 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:border-[#BE123C]/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--brand-base-2)]"
+                className="inline-flex items-center justify-center rounded-full border border-brand-base-3/70 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:border-brand-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-brand-base-2"
               >
                 Logout Admin
               </button>
@@ -270,7 +270,7 @@ export default function Navbar() {
                 <button
                   type="button"
                   onClick={handleDummyLoginRedirect}
-                  className="inline-flex items-center justify-center rounded-full border border-[color:var(--brand-base-3)]/70 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:border-[#BE123C]/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--brand-base-2)]"
+                  className="inline-flex items-center justify-center rounded-full border border-brand-base-3/70 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:border-brand-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-brand-base-2"
                 >
                   Login (Dummy)
                 </button>
@@ -283,9 +283,9 @@ export default function Navbar() {
                   type="button"
                   onClick={() => setMemberMenuOpen((v) => !v)}
                   aria-expanded={memberMenuOpen}
-                  className="inline-flex items-center justify-center gap-2 rounded-full border border-[color:var(--brand-base-3)]/70 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:border-[#BE123C]/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--brand-base-2)]"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-brand-base-3/70 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:border-brand-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-brand-base-2"
                 >
-                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] text-[11px] font-semibold text-white">
+                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep text-[11px] font-semibold text-white">
                     {member.initial}
                   </span>
                   <span className="hidden sm:inline">Member</span>
@@ -305,8 +305,8 @@ export default function Navbar() {
                 </button>
 
                 {memberMenuOpen && (
-                  <div className="absolute right-0 z-50 mt-2 w-56 overflow-hidden rounded-xl border border-[color:var(--brand-base-3)]/60 bg-white shadow-lg shadow-pink-200/40">
-                    <div className="border-b border-[color:var(--brand-base-3)]/60 bg-[color:var(--brand-base-2)] px-4 py-3">
+                  <div className="absolute right-0 z-50 mt-2 w-56 overflow-hidden rounded-xl border border-brand-base-3/60 bg-white shadow-[var(--brand-shadow-lg)]">
+                    <div className="border-b border-brand-base-3/60 bg-brand-base-2 px-4 py-3">
                       <p className="text-xs font-semibold text-slate-500">
                         Welcome
                       </p>
@@ -325,7 +325,7 @@ export default function Navbar() {
                       <NavLink
                         to="/memberarea"
                         onClick={() => setMemberMenuOpen(false)}
-                        className="flex items-center justify-between rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-[color:var(--brand-base-2)] hover:text-[#BE123C]"
+                        className="flex items-center justify-between rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-brand-base-2 hover:text-brand-primary"
                       >
                         <span>My Bookings</span>
                         <span className="text-xs font-semibold text-slate-400">
@@ -336,7 +336,7 @@ export default function Navbar() {
                       <NavLink
                         to="/memberarea"
                         onClick={() => setMemberMenuOpen(false)}
-                        className="mt-1 flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-[color:var(--brand-base-2)] hover:text-[#BE123C]"
+                        className="mt-1 flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-brand-base-2 hover:text-brand-primary"
                       >
                         <span>Profile</span>
                         <span className="text-xs font-semibold text-slate-400">
@@ -347,10 +347,10 @@ export default function Navbar() {
                       <button
                         type="button"
                         onClick={handleLogout}
-                        className="mt-1 flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold text-[#BE123C] hover:bg-[color:var(--brand-base-2)]"
+                        className="mt-1 flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold text-brand-primary hover:bg-brand-base-2"
                       >
                         <span>Logout</span>
-                        <span className="text-xs font-semibold text-[#BE123C]">
+                        <span className="text-xs font-semibold text-brand-primary">
                           Exit
                         </span>
                       </button>
@@ -371,10 +371,10 @@ export default function Navbar() {
           onClick={() => setMobileMenuOpen(false)}
         />
 
-        <div className="absolute left-0 top-0 h-full w-80 max-w-[85vw] overflow-hidden rounded-r-3xl border border-[color:var(--brand-base-3)]/60 bg-[color:var(--brand-base-2)]/95 backdrop-blur-md shadow-xl shadow-pink-200/30">
-          <div className="flex items-center justify-between border-b border-[color:var(--brand-base-3)]/60 bg-[color:var(--brand-base-2)] px-4 py-4">
+        <div className="absolute left-0 top-0 h-full w-80 max-w-[85vw] overflow-hidden rounded-r-3xl border border-brand-base-3/60 bg-brand-base-2/95 backdrop-blur-md shadow-[var(--brand-shadow-lg)]">
+          <div className="flex items-center justify-between border-b border-brand-base-3/60 bg-brand-base-2 px-4 py-4">
             <div className="flex items-center gap-2">
-              <div className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full bg-[color:var(--brand-base-2)] shadow-sm shadow-pink-200/80 ring-1 ring-[color:var(--brand-base-3)]/60">
+              <div className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full bg-brand-base-2 shadow-[var(--brand-shadow-sm)] ring-1 ring-[color:var(--brand-base-3)]/60">
                 <img
                   src="/logo.png"
                   alt="Beautier Studio logo"
@@ -396,7 +396,7 @@ export default function Navbar() {
               type="button"
               onClick={() => setMobileMenuOpen(false)}
               aria-label="Close menu"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[color:var(--brand-base-3)]/70 bg-white/70 backdrop-blur transition hover:border-[#BE123C]/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--brand-base-2)]"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-brand-base-3/70 bg-white/70 backdrop-blur transition hover:border-brand-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-brand-base-2"
             >
               <svg
                 className="h-5 w-5 text-slate-700"
@@ -421,8 +421,8 @@ export default function Navbar() {
                 className={({ isActive }) =>
                   `block rounded-xl px-3 py-2 text-sm font-semibold transition ${
                     isActive
-                      ? 'text-[#BE123C] bg-[#FFF7F9] ring-1 ring-pink-100'
-                      : 'text-slate-700 hover:text-[#BE123C] hover:bg-white/60'
+                      ? 'text-brand-primary bg-brand-surface-soft ring-1 ring-brand-border-subtle'
+                      : 'text-slate-700 hover:text-brand-primary hover:bg-white/60'
                   }`
                 }
               >
@@ -434,8 +434,8 @@ export default function Navbar() {
                 className={({ isActive }) =>
                   `block rounded-xl px-3 py-2 text-sm font-semibold transition ${
                     isActive
-                      ? 'text-[#BE123C] bg-[#FFF7F9] ring-1 ring-pink-100'
-                      : 'text-slate-700 hover:text-[#BE123C] hover:bg-white/60'
+                      ? 'text-brand-primary bg-brand-surface-soft ring-1 ring-brand-border-subtle'
+                      : 'text-slate-700 hover:text-brand-primary hover:bg-white/60'
                   }`
                 }
               >
@@ -447,8 +447,8 @@ export default function Navbar() {
                 className={({ isActive }) =>
                   `block rounded-xl px-3 py-2 text-sm font-semibold transition ${
                     isActive
-                      ? 'text-[#BE123C] bg-[#FFF7F9] ring-1 ring-pink-100'
-                      : 'text-slate-700 hover:text-[#BE123C] hover:bg-white/60'
+                      ? 'text-brand-primary bg-brand-surface-soft ring-1 ring-brand-border-subtle'
+                      : 'text-slate-700 hover:text-brand-primary hover:bg-white/60'
                   }`
                 }
               >
@@ -460,8 +460,8 @@ export default function Navbar() {
                 className={({ isActive }) =>
                   `block rounded-xl px-3 py-2 text-sm font-semibold transition ${
                     isActive
-                      ? 'text-[#BE123C] bg-[#FFF7F9] ring-1 ring-pink-100'
-                      : 'text-slate-700 hover:text-[#BE123C] hover:bg-white/60'
+                      ? 'text-brand-primary bg-brand-surface-soft ring-1 ring-brand-border-subtle'
+                      : 'text-slate-700 hover:text-brand-primary hover:bg-white/60'
                   }`
                 }
               >
@@ -473,8 +473,8 @@ export default function Navbar() {
                 className={({ isActive }) =>
                   `block rounded-xl px-3 py-2 text-sm font-semibold transition ${
                     isActive
-                      ? 'text-[#BE123C] bg-[#FFF7F9] ring-1 ring-pink-100'
-                      : 'text-slate-700 hover:text-[#BE123C] hover:bg-white/60'
+                      ? 'text-brand-primary bg-brand-surface-soft ring-1 ring-brand-border-subtle'
+                      : 'text-slate-700 hover:text-brand-primary hover:bg-white/60'
                   }`
                 }
               >
@@ -482,11 +482,11 @@ export default function Navbar() {
               </NavLink>
             </div>
 
-            <div className="mt-6 space-y-3 border-t border-[color:var(--brand-base-3)]/60 pt-4">
+            <div className="mt-6 space-y-3 border-t border-brand-base-3/60 pt-4">
               <NavLink
                 to="/booking"
                 onClick={() => setMobileMenuOpen(false)}
-                className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-6 py-3 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-[#FFF7F9]"
+                className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-6 py-3 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-brand-surface-soft"
               >
                 Book Now
               </NavLink>
@@ -498,7 +498,7 @@ export default function Navbar() {
                     setMobileMenuOpen(false)
                     handleAdminLogout()
                   }}
-                  className="inline-flex w-full items-center justify-center rounded-full border border-[color:var(--brand-base-3)]/70 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:border-[#BE123C]/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--brand-base-2)]"
+                  className="inline-flex w-full items-center justify-center rounded-full border border-brand-base-3/70 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:border-brand-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-brand-base-2"
                 >
                   Logout Admin
                 </button>
@@ -509,7 +509,7 @@ export default function Navbar() {
                     setMobileMenuOpen(false)
                     handleDummyLoginRedirect()
                   }}
-                  className="inline-flex w-full items-center justify-center rounded-full border border-[color:var(--brand-base-3)]/70 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:border-[#BE123C]/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--brand-base-2)]"
+                  className="inline-flex w-full items-center justify-center rounded-full border border-brand-base-3/70 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition hover:border-brand-primary/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-brand-base-2"
                 >
                   Login (Dummy)
                 </button>
@@ -518,7 +518,7 @@ export default function Navbar() {
                   <NavLink
                     to="/memberarea"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="flex w-full items-center justify-between rounded-xl bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur ring-1 ring-pink-100 transition hover:text-[#BE123C] hover:ring-[#BE123C]/30"
+                    className="flex w-full items-center justify-between rounded-xl bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur ring-1 ring-brand-border-subtle transition hover:text-brand-primary hover:ring-brand-primary/30"
                   >
                     <span>My Bookings</span>
                     <span className="text-[11px] font-semibold text-slate-400">Dummy</span>
@@ -526,7 +526,7 @@ export default function Navbar() {
                   <NavLink
                     to="/memberarea"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="flex w-full items-center justify-between rounded-xl bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur ring-1 ring-pink-100 transition hover:text-[#BE123C] hover:ring-[#BE123C]/30"
+                    className="flex w-full items-center justify-between rounded-xl bg-white/70 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur ring-1 ring-brand-border-subtle transition hover:text-brand-primary hover:ring-brand-primary/30"
                   >
                     <span>Profile</span>
                     <span className="text-[11px] font-semibold text-slate-400">Dummy</span>
@@ -537,10 +537,10 @@ export default function Navbar() {
                       setMobileMenuOpen(false)
                       handleLogout()
                     }}
-                    className="flex w-full items-center justify-between rounded-xl px-4 py-2 text-sm font-semibold text-[#BE123C] shadow-sm backdrop-blur transition hover:bg-white/60 ring-1 ring-pink-100"
+                    className="flex w-full items-center justify-between rounded-xl px-4 py-2 text-sm font-semibold text-brand-primary shadow-sm backdrop-blur transition hover:bg-white/60 ring-1 ring-brand-border-subtle"
                   >
                     <span>Logout</span>
-                    <span className="text-[11px] font-semibold text-[#BE123C]">Exit</span>
+                    <span className="text-[11px] font-semibold text-brand-primary">Exit</span>
                   </button>
                 </div>
               )}

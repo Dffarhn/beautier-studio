@@ -78,7 +78,14 @@ export default function DashboardPage({
     return String(value)
   }
 
-  const pieColors = ['#BE123C', '#9D174D', '#F472B6', '#F9A8D4', '#F9A8D4', '#FB7185']
+  const pieColors = [
+    'var(--brand-primary)',
+    'var(--brand-primary-deep)',
+    'var(--brand-gradient-mid)',
+    'var(--brand-ring)',
+    'var(--brand-base-3)',
+    'var(--brand-base-1)',
+  ]
 
   const pieTopList = servicePieData.filter((d) => d.name !== 'Other').slice(0, 5)
 
@@ -92,7 +99,7 @@ export default function DashboardPage({
   return (
     <div className="space-y-4">
       {/* TOP TIME FILTER */}
-      <div className="rounded-3xl border border-pink-100/60 bg-white/70 p-4 shadow-sm">
+      <div className="rounded-3xl border border-brand-border-subtle/70 bg-white/70 p-4 shadow-sm">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
@@ -113,7 +120,7 @@ export default function DashboardPage({
                   onClick={() => onTimeFilterChange(t.id)}
                   className={`rounded-full px-4 py-2 text-sm font-semibold transition ${
                     active
-                      ? 'bg-linear-to-r from-[#BE123C] to-[#9D174D] text-white shadow-sm shadow-pink-300/60'
+                      ? 'bg-linear-to-r from-brand-primary to-brand-primary-deep text-white shadow-[var(--brand-shadow-md)]'
                       : 'bg-white/70 text-slate-700 hover:bg-white'
                   }`}
                   aria-pressed={active}
@@ -129,23 +136,23 @@ export default function DashboardPage({
       {/* 1) TOP SUMMARY */}
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
         <div
-          className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm"
+          className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm"
           role="group"
           aria-label="Revenue metric"
         >
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Revenue today
           </p>
-          <p className="mt-2 text-xl font-semibold text-[#BE123C]">
+          <p className="mt-2 text-xl font-semibold text-brand-primary">
             {formatRp(revenueToday)}
           </p>
         </div>
 
-        <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Bookings today
           </p>
-          <p className="mt-2 text-xl font-semibold text-[#BE123C]">
+          <p className="mt-2 text-xl font-semibold text-brand-primary">
             {bookingsToday}
           </p>
         </div>
@@ -154,7 +161,7 @@ export default function DashboardPage({
           className={`rounded-3xl border p-4 shadow-sm ${
             completionGood
               ? 'border-emerald-200 bg-emerald-50'
-              : 'border-pink-200 bg-[#FFF7F9]'
+              : 'border-brand-border bg-brand-surface-soft'
           }`}
         >
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-600">
@@ -162,14 +169,14 @@ export default function DashboardPage({
           </p>
           <p
             className={`mt-2 text-xl font-semibold ${
-              completionGood ? 'text-emerald-700' : 'text-[#BE123C]'
+              completionGood ? 'text-emerald-700' : 'text-brand-primary'
             }`}
           >
             {completionPct}%
           </p>
         </div>
 
-        <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Top therapist
           </p>
@@ -181,7 +188,7 @@ export default function DashboardPage({
           </p>
         </div>
 
-        <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Most popular service
           </p>
@@ -195,10 +202,10 @@ export default function DashboardPage({
       </div>
 
       {/* 2) MAIN CHART HERO */}
-      <div className="rounded-3xl border border-pink-100/60 bg-white/70 p-4 shadow-sm">
+      <div className="rounded-3xl border border-brand-border-subtle/70 bg-white/70 p-4 shadow-sm">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
               Business performance
             </p>
             <h2 className="mt-1 text-lg font-semibold text-slate-900 sm:text-xl">
@@ -210,7 +217,7 @@ export default function DashboardPage({
           </div>
 
           <div className="flex flex-wrap items-center justify-end gap-2">
-            <div className="inline-flex rounded-2xl border border-pink-100 bg-[#FFF7F9] p-1">
+            <div className="inline-flex rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-1">
               {CHART_MODES.map((m) => {
                 const active = m.id === mode
                 return (
@@ -220,7 +227,7 @@ export default function DashboardPage({
                     onClick={() => setMode(m.id)}
                     className={`rounded-xl px-3 py-2 text-sm font-semibold transition ${
                       active
-                        ? 'bg-linear-to-r from-[#BE123C] to-[#9D174D] text-white shadow-sm shadow-pink-300/60'
+                        ? 'bg-linear-to-r from-brand-primary to-brand-primary-deep text-white shadow-[var(--brand-shadow-md)]'
                         : 'text-slate-700 hover:bg-white'
                     }`}
                     aria-pressed={active}
@@ -233,7 +240,7 @@ export default function DashboardPage({
           </div>
         </div>
 
-        <div className="mt-4 h-[220px] w-full min-h-[220px] rounded-2xl bg-[#FFF7F9] p-2 sm:h-[300px] sm:min-h-[300px]">
+        <div className="mt-4 h-[220px] w-full min-h-[220px] rounded-2xl bg-brand-surface-soft p-2 sm:h-[300px] sm:min-h-[300px]">
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={chartData}>
               <CartesianGrid strokeDasharray="3 3" />
@@ -253,7 +260,7 @@ export default function DashboardPage({
               <Line
                 type="monotone"
                 dataKey="value"
-                stroke="#BE123C"
+                stroke="var(--brand-primary)"
                 strokeWidth={3}
                 dot={false}
                 activeDot={{ r: 6 }}
@@ -266,7 +273,7 @@ export default function DashboardPage({
       {/* 3) SECONDARY GRID (2 columns) */}
       <div className="grid gap-4 lg:grid-cols-2">
         {/* LEFT: Upcoming bookings */}
-        <div className="rounded-3xl border border-pink-100/60 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle/70 bg-white p-4 shadow-sm">
           <div className="flex items-end justify-between gap-3">
             <div>
               <h3 className="text-lg font-semibold text-slate-900">
@@ -276,21 +283,21 @@ export default function DashboardPage({
                 Today + nearest schedule (dummy).
               </p>
             </div>
-            <div className="text-[11px] font-semibold text-[#BE123C]">
+            <div className="text-[11px] font-semibold text-brand-primary">
               {upcomingBookings.length ? `${upcomingBookings.length} items` : 'No data'}
             </div>
           </div>
 
           <div className="mt-4 space-y-2">
             {upcomingBookings.length === 0 ? (
-              <div className="rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4 text-sm text-slate-600">
+              <div className="rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4 text-sm text-slate-600">
                 Belum ada jadwal booking dummy.
               </div>
             ) : (
               upcomingBookings.slice(0, 7).map((b) => (
                 <article
                   key={b.id}
-                  className="flex flex-col gap-2 rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4 sm:flex-row sm:items-start sm:justify-between"
+                  className="flex flex-col gap-2 rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4 sm:flex-row sm:items-start sm:justify-between"
                 >
                   <div className="min-w-0">
                     <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
@@ -318,7 +325,7 @@ export default function DashboardPage({
         </div>
 
         {/* RIGHT: Distribution / Top services */}
-        <div className="rounded-3xl border border-pink-100/60 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle/70 bg-white p-4 shadow-sm">
           <h3 className="text-lg font-semibold text-slate-900">
             Top services distribution
           </h3>
@@ -327,7 +334,7 @@ export default function DashboardPage({
           </p>
 
           <div className="mt-4 flex flex-col gap-4">
-            <div className="h-[200px] w-full min-h-[200px] rounded-2xl bg-[#FFF7F9] p-2 sm:h-[240px] sm:min-h-[240px]">
+            <div className="h-[200px] w-full min-h-[200px] rounded-2xl bg-brand-surface-soft p-2 sm:h-[240px] sm:min-h-[240px]">
               <ResponsiveContainer width="100%" height="100%">
                 <PieChart>
                   <Pie
@@ -356,14 +363,14 @@ export default function DashboardPage({
 
             <div className="space-y-2">
               {pieTopList.length === 0 ? (
-                <div className="rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4 text-sm text-slate-600">
+                <div className="rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4 text-sm text-slate-600">
                   Tidak ada data service.
                 </div>
               ) : (
                 pieTopList.map((d, idx) => (
                   <div
                     key={`${d.name}-${idx}`}
-                    className="flex items-center justify-between gap-3 rounded-2xl border border-pink-100 bg-white px-3 py-2"
+                    className="flex items-center justify-between gap-3 rounded-2xl border border-brand-border-subtle bg-white px-3 py-2"
                   >
                     <div className="flex min-w-0 items-center gap-2">
                       <span
@@ -374,7 +381,7 @@ export default function DashboardPage({
                         {d.name}
                       </p>
                     </div>
-                    <p className="text-sm font-semibold text-[#BE123C]">{d.value}</p>
+                    <p className="text-sm font-semibold text-brand-primary">{d.value}</p>
                   </div>
                 ))
               )}
@@ -389,7 +396,7 @@ export default function DashboardPage({
       </div>
 
       {/* 4) PERFORMANCE SECTION */}
-      <div className="rounded-3xl border border-pink-100/60 bg-white p-4 shadow-sm">
+      <div className="rounded-3xl border border-brand-border-subtle/70 bg-white p-4 shadow-sm">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <h3 className="text-lg font-semibold text-slate-900">
@@ -401,11 +408,11 @@ export default function DashboardPage({
           </div>
 
           {lowBookingsToday && (
-            <div className="rounded-2xl border border-pink-200 bg-[#FFF7F9] px-4 py-3">
+            <div className="rounded-2xl border border-brand-border bg-brand-surface-soft px-4 py-3">
               <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-600">
                 Alert
               </p>
-              <p className="mt-1 text-sm font-semibold text-[#BE123C]">
+              <p className="mt-1 text-sm font-semibold text-brand-primary">
                 Low bookings today
               </p>
               <p className="mt-1 text-xs font-semibold text-slate-600">
@@ -415,8 +422,8 @@ export default function DashboardPage({
           )}
         </div>
 
-        <div className="mt-4 overflow-hidden rounded-2xl border border-pink-100 bg-[#FFF7F9]">
-          <div className="divide-y divide-pink-100/60">
+        <div className="mt-4 overflow-hidden rounded-2xl border border-brand-border-subtle bg-brand-surface-soft">
+          <div className="divide-y divide-brand-border-subtle/70">
             {therapistRanking.length === 0 ? (
               <div className="p-4 text-sm text-slate-600">
                 No therapist booking data (dummy).
@@ -431,8 +438,8 @@ export default function DashboardPage({
                     <div
                       className={`flex h-11 w-11 items-center justify-center rounded-2xl text-sm font-bold ${
                         idx === 0
-                          ? 'bg-linear-to-r from-[#BE123C] to-[#9D174D] text-white'
-                          : 'bg-white text-slate-700 ring-1 ring-pink-100'
+                          ? 'bg-linear-to-r from-brand-primary to-brand-primary-deep text-white'
+                          : 'bg-white text-slate-700 ring-1 ring-brand-border-subtle'
                       }`}
                     >
                       {String(t.therapist || '?').slice(0, 1).toUpperCase()}

@@ -111,10 +111,10 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#FFF7F9] px-4 py-10 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-brand-surface-soft px-4 py-10 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-3xl space-y-6">
-        <div className="rounded-3xl border border-pink-100/60 bg-white/70 p-6 backdrop-blur">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+        <div className="rounded-3xl border border-brand-border-subtle/70 bg-white/70 p-6 backdrop-blur">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
             Dummy Login
           </p>
           <h1 className="mt-2 text-2xl font-semibold text-slate-900">
@@ -126,7 +126,7 @@ export default function LoginPage() {
         </div>
 
         <div className="grid gap-4 lg:grid-cols-2">
-          <div className="rounded-3xl border border-pink-100 bg-white p-6">
+          <div className="rounded-3xl border border-brand-border-subtle bg-white p-6">
             <h2 className="text-lg font-semibold text-slate-900">Admin</h2>
             <p className="mt-2 text-sm text-slate-600">
               Untuk buka halaman control panel dummy.
@@ -134,13 +134,13 @@ export default function LoginPage() {
             <button
               type="button"
               onClick={handleAdminLogin}
-              className="mt-4 inline-flex w-full items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110"
+              className="mt-4 inline-flex w-full items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110"
             >
               Masuk Admin (Dummy)
             </button>
           </div>
 
-          <div className="rounded-3xl border border-pink-100 bg-white p-6">
+          <div className="rounded-3xl border border-brand-border-subtle bg-white p-6">
             <h2 className="text-lg font-semibold text-slate-900">Member</h2>
             <p className="mt-2 text-sm text-slate-600">
               Untuk buka member area dummy dan lihat tier/points.
@@ -163,7 +163,7 @@ export default function LoginPage() {
                     // ignore
                   }
                 }}
-                className="mt-2 w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
               >
                 {dummyUsers.map((u) => (
                   <option key={u.id} value={u.id}>
@@ -176,7 +176,7 @@ export default function LoginPage() {
             <button
               type="button"
               onClick={handleMemberLogin}
-              className="mt-4 inline-flex w-full items-center justify-center rounded-full border border-pink-200 bg-white px-4 py-2 text-sm font-semibold text-[#BE123C] shadow-sm transition hover:bg-[#FFF7F9]"
+              className="mt-4 inline-flex w-full items-center justify-center rounded-full border border-brand-border bg-white px-4 py-2 text-sm font-semibold text-brand-primary shadow-sm transition hover:bg-brand-surface-soft"
             >
               Masuk Member (Dummy)
             </button>

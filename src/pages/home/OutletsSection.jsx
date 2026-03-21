@@ -35,14 +35,14 @@ export default function OutletsSection() {
             ease: [0.22, 1, 0.36, 1],
           }}
           whileHover={reducedMotion ? undefined : { y: -4, scale: 1.003 }}
-          className="grid gap-6 rounded-2xl bg-white/95 p-5 shadow-sm shadow-pink-100/70 ring-1 ring-pink-100 md:grid-cols-2 md:items-stretch md:p-6"
+          className="grid gap-6 rounded-2xl bg-white/95 p-5 shadow-[var(--brand-shadow-sm)] ring-1 ring-brand-border-subtle md:grid-cols-2 md:items-stretch md:p-6"
         >
           <div className="flex flex-col gap-3 md:justify-between">
             <div>
               <h3 className="text-sm font-semibold text-slate-900 sm:text-base">
                 {o.name}
               </h3>
-              <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+              <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
                 Our Location
               </p>
             </div>
@@ -62,7 +62,7 @@ export default function OutletsSection() {
               Get Directions
             </p>
 
-            <div className="relative overflow-hidden rounded-xl bg-white/60 ring-1 ring-pink-100 shadow-sm shadow-pink-100/70">
+            <div className="relative overflow-hidden rounded-xl bg-white/60 ring-1 ring-brand-border-subtle shadow-[var(--brand-shadow-sm)]">
               <iframe
                 title={`Map - ${o.name}`}
                 src={getMapsEmbedUrl(o.address)}
@@ -74,7 +74,7 @@ export default function OutletsSection() {
 
               <button
                 type="button"
-                className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1.5 text-[11px] font-semibold text-slate-800 shadow-md shadow-slate-900/20 backdrop-blur transition hover:bg-[#BE123C] hover:text-white"
+                className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1.5 text-[11px] font-semibold text-slate-800 shadow-md shadow-slate-900/20 backdrop-blur transition hover:bg-brand-primary hover:text-white"
                 onClick={() => {
                   window.open(
                     getMapsSearchUrl(o.address),

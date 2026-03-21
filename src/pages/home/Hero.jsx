@@ -60,7 +60,7 @@ export default function Hero() {
         />
       ))}
       <div className="absolute inset-0 bg-linear-to-r from-slate-950/85 via-slate-950/60 to-slate-900/20" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(249,168,212,0.35),transparent_50%),radial-gradient(circle_at_80%_30%,rgba(190,18,60,0.25),transparent_45%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,var(--brand-hero-glow-soft),transparent_50%),radial-gradient(circle_at_80%_30%,var(--brand-hero-glow-deep),transparent_45%)]" />
 
       <div className="relative mx-auto flex w-full max-w-6xl flex-col gap-12 px-4 py-28 sm:px-6 lg:flex-row lg:items-center lg:px-8 lg:py-32">
         <div className="max-w-xl space-y-7">
@@ -68,7 +68,7 @@ export default function Hero() {
             initial={entranceInitial}
             animate={entranceAnimate}
             transition={{ duration: 0.6, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
-            className="inline-flex rounded-full bg-white/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-pink-100 backdrop-blur"
+            className="inline-flex rounded-full bg-white/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-base-2 backdrop-blur"
           >
             Start your beauty era
           </MotionP>
@@ -79,7 +79,7 @@ export default function Hero() {
             className="text-balance text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl"
           >
             Beautier Studio
-            <span className="block text-[#F9A8D4]">Simple • Beauty • Elegant</span>
+            <span className="block text-brand-base-1">Simple • Beauty • Elegant</span>
           </MotionH1>
           <MotionP
             initial={entranceInitial}
@@ -100,14 +100,14 @@ export default function Hero() {
           >
             <Link
               to="/booking"
-              className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-pink-500/40 transition hover:translate-y-px hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+              className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-[var(--brand-shadow-lg)] transition hover:translate-y-px hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
             >
               Book sekarang
             </Link>
             <button
               type="button"
               onClick={handleExploreClick}
-              className="inline-flex items-center justify-center rounded-full border border-white/40 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4] focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+              className="inline-flex items-center justify-center rounded-full border border-white/40 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
             >
               Lihat layanan
             </button>
@@ -124,7 +124,7 @@ export default function Hero() {
               <span>Certified Therapists</span>
             </div>
             <div className="flex items-center gap-2">
-              <span className="inline-block h-2 w-2 rounded-full bg-pink-300" />
+              <span className="inline-block h-2 w-2 rounded-full bg-brand-base-1" />
               <span>Premium Products</span>
             </div>
             <div className="flex items-center gap-2">
@@ -138,7 +138,7 @@ export default function Hero() {
           <div className="absolute left-0 top-0 -translate-x-2 -translate-y-2 space-y-2">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-white/90 shadow-sm backdrop-blur">
               <svg
-                className="h-4 w-4 text-[#F9A8D4]"
+                className="h-4 w-4 text-brand-base-1"
                 viewBox="0 0 24 24"
                 fill="currentColor"
                 aria-hidden="true"
@@ -150,7 +150,7 @@ export default function Hero() {
       
             <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-white/90 shadow-sm backdrop-blur">
               <svg
-                className="h-4 w-4 text-[#F9A8D4]"
+                className="h-4 w-4 text-brand-base-1"
                 viewBox="0 0 24 24"
                 fill="currentColor"
                 aria-hidden="true"

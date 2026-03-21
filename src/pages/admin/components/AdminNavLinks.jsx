@@ -12,10 +12,10 @@ const NAV_ITEMS = [
 ]
 
 function linkClassName(isActive) {
-  return `block w-full rounded-xl border border-pink-100/60 px-3 py-2 text-left text-sm font-semibold transition border-l-2 ${
+  return `block w-full rounded-xl border border-brand-border-subtle/70 px-3 py-2 text-left text-sm font-semibold transition border-l-2 ${
     isActive
-      ? 'bg-[#FFF7F9] text-[#BE123C] border-l-[#BE123C] ring-1 ring-[#F9A8D4]/60'
-      : 'bg-white/70 text-slate-700 hover:bg-[#FFF7F9] border-l-transparent'
+      ? 'bg-brand-surface-soft text-brand-primary border-l-brand-primary ring-1 ring-brand-ring/60'
+      : 'bg-white/70 text-slate-700 hover:bg-brand-surface-soft border-l-transparent'
   }`
 }
 

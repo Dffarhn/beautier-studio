@@ -81,17 +81,17 @@ export default function TherapistDetailPage() {
 
   if (!therapist) {
     return (
-      <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
+      <div className="flex min-h-screen flex-col bg-brand-surface-soft">
         <Navbar />
         <main className="mt-16 flex-1 flex items-center justify-center px-4">
           <div className="max-w-md text-center">
-            <p className="text-sm font-semibold text-[#BE123C]">Therapist not found</p>
+            <p className="text-sm font-semibold text-brand-primary">Therapist not found</p>
             <p className="mt-2 text-sm text-slate-700">
               Kami tidak menemukan data therapist yang kamu pilih.
             </p>
             <Link
               to="/therapists"
-              className="mt-4 inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60"
+              className="mt-4 inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)]"
             >
               Kembali ke Therapists
             </Link>
@@ -130,16 +130,16 @@ export default function TherapistDetailPage() {
     Boolean(selectedService) && Boolean(selectedDate) && Boolean(selectedTimeSlot)
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
+    <div className="flex min-h-screen flex-col bg-brand-surface-soft">
       <Navbar />
 
-      <main className="mt-16 flex-1 border-b border-pink-100/40 bg-[#FFF7F9] py-10 sm:py-14">
+      <main className="mt-16 flex-1 border-b border-brand-border-subtle/60 bg-brand-surface-soft py-10 sm:py-14">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:items-start">
             {/* Detail side */}
             <div className="space-y-6">
-              <div className="relative overflow-hidden rounded-3xl bg-pink-50 p-1 ring-1 ring-pink-100/70 shadow-md shadow-pink-100/90">
-                <div className="overflow-hidden rounded-[2rem] bg-[#FFF7F9]">
+              <div className="relative overflow-hidden rounded-3xl bg-brand-surface-soft p-1 ring-1 ring-brand-border-subtle/80 shadow-[var(--brand-shadow-md)]">
+                <div className="overflow-hidden rounded-[2rem] bg-brand-surface-soft">
                   <img
                     src={therapist.avatar}
                     alt={therapist.name}
@@ -150,7 +150,7 @@ export default function TherapistDetailPage() {
               </div>
 
               <div className="space-y-3">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-pink-500">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-brand-primary">
                   Therapist Detail
                 </p>
                 <h1 className="text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
@@ -170,7 +170,7 @@ export default function TherapistDetailPage() {
                 </div>
               </div>
 
-              <div className="space-y-5 border-t border-pink-100/60 pt-5">
+              <div className="space-y-5 border-t border-brand-border-subtle/70 pt-5">
                 <div>
                   <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400">
                     Keahlian
@@ -189,7 +189,7 @@ export default function TherapistDetailPage() {
                 <button
                   type="button"
                   onClick={handleOpenBooking}
-                  className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-6 py-3 text-sm font-semibold text-white shadow-md shadow-pink-300/70 transition-all duration-200 ease-out hover:brightness-110 hover:shadow-lg hover:shadow-pink-300/80 active:scale-95"
+                  className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-6 py-3 text-sm font-semibold text-white shadow-[var(--brand-shadow-lg)] transition-all duration-200 ease-out hover:brightness-110 hover:shadow-[var(--brand-shadow-lg)] active:scale-95"
                 >
                   Lihat jadwal & pilih slot
                 </button>
@@ -201,7 +201,7 @@ export default function TherapistDetailPage() {
 
             {/* Booking inline */}
             <div ref={scheduleRef} className="space-y-5">
-              <div className="rounded-3xl border border-pink-100/70 bg-white/70 p-4 shadow-sm shadow-pink-100/60 backdrop-blur">
+              <div className="rounded-3xl border border-brand-border-subtle/70 bg-white/70 p-4 shadow-[var(--brand-shadow-sm)] backdrop-blur">
                 <div className="flex items-center justify-between gap-3">
                   <div>
                     <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
@@ -211,7 +211,7 @@ export default function TherapistDetailPage() {
                       {selectedService ? 'Pilih tanggal & jam' : 'Pilih service terlebih dahulu'}
                     </p>
                   </div>
-                  <p className="text-[11px] text-[#BE123C] font-semibold">
+                  <p className="text-[11px] text-brand-primary font-semibold">
                     {bookingTherapist.name}
                   </p>
                 </div>
@@ -223,7 +223,7 @@ export default function TherapistDetailPage() {
                       <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
                         Select a Service
                       </p>
-                      <div className="mt-3 grid gap-px rounded-lg border border-pink-100 bg-pink-50 text-xs sm:text-sm">
+                      <div className="mt-3 grid gap-px rounded-lg border border-brand-border-subtle bg-brand-surface-soft text-xs sm:text-sm">
                         {bookingServices.map((svc) => {
                           const active = selectedService?.id === svc.id
                           return (
@@ -233,8 +233,8 @@ export default function TherapistDetailPage() {
                               onClick={() => handlePickService(svc)}
                               className={`relative flex items-center justify-between gap-3 bg-white px-3 py-2 text-left transition duration-150 ease-out ${
                                 active
-                                  ? 'bg-[#FFF7F9] shadow-sm shadow-pink-200/60 ring-1 ring-inset ring-[#BE123C]/25 before:absolute before:left-0 before:top-0 before:h-full before:w-1 before:bg-linear-to-b before:from-[#BE123C] before:via-[#F472B6] before:to-[#F9A8D4]'
-                                  : 'hover:-translate-y-0.5 hover:bg-[#FFF7F9]/60 hover:shadow-sm hover:shadow-pink-200/60 active:translate-y-0'
+                                  ? 'bg-brand-surface-soft shadow-sm shadow-[var(--brand-shadow-sm)] ring-1 ring-inset ring-brand-primary/25 before:absolute before:left-0 before:top-0 before:h-full before:w-1 before:bg-linear-to-b before:from-brand-primary before:via-brand-gradient-mid before:to-brand-ring'
+                                  : 'hover:-translate-y-0.5 hover:bg-brand-surface-soft/60 hover:shadow-sm hover:shadow-[var(--brand-shadow-sm)] active:translate-y-0'
                               }`}
                             >
                               <div>
@@ -257,7 +257,7 @@ export default function TherapistDetailPage() {
                           Select Date
                         </p>
                         <div className="mt-3 grid gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-                          <div className="rounded-xl border border-pink-100 bg-white p-3">
+                          <div className="rounded-xl border border-brand-border-subtle bg-white p-3">
                             <div className="flex items-center justify-between">
                               <button
                                 type="button"
@@ -302,10 +302,10 @@ export default function TherapistDetailPage() {
                                     ' bg-slate-200 text-slate-400 cursor-not-allowed'
                                 } else if (selected) {
                                   classes +=
-                                    ' bg-[#BE123C] text-white shadow-md shadow-pink-300/70 ring-2 ring-[#F9A8D4]/60 ring-offset-2 ring-offset-white'
+                                    ' bg-brand-primary text-white shadow-[var(--brand-shadow-lg)] ring-2 ring-brand-ring/60 ring-offset-2 ring-offset-white'
                                 } else {
                                   classes +=
-                                    ' border border-slate-200 bg-white text-slate-700 hover:-translate-y-0.5 hover:bg-[#FFF7F9] hover:shadow-sm hover:shadow-pink-200/70 hover:border-[#BE123C]/40 active:translate-y-0'
+                                    ' border border-slate-200 bg-white text-slate-700 hover:-translate-y-0.5 hover:bg-brand-surface-soft hover:shadow-sm hover:shadow-[var(--brand-shadow-md)] hover:border-brand-primary/40 active:translate-y-0'
                                 }
 
                                 return (
@@ -327,7 +327,7 @@ export default function TherapistDetailPage() {
                             </p>
                           </div>
 
-                          <div className="rounded-xl border border-pink-100 bg-white p-3">
+                          <div className="rounded-xl border border-brand-border-subtle bg-white p-3">
                             <p className="text-xs font-medium text-slate-700">Time Slots</p>
                             <div className="mt-2 max-h-40 space-y-1 overflow-y-auto pr-1 text-xs">
                               {timeSlots.map((slot) => {
@@ -343,8 +343,8 @@ export default function TherapistDetailPage() {
                                       disabled
                                         ? 'bg-slate-50 text-slate-300 cursor-not-allowed'
                                         : active
-                                          ? 'bg-[#BE123C] text-white shadow-sm shadow-pink-300/60 ring-1 ring-[#F9A8D4]/60'
-                                          : 'bg-slate-50 text-slate-700 transition duration-150 ease-out hover:-translate-y-0.5 hover:bg-[#FFF7F9] hover:shadow-sm hover:shadow-pink-200/70 active:translate-y-0'
+                                          ? 'bg-brand-primary text-white shadow-[var(--brand-shadow-md)] ring-1 ring-brand-ring/60'
+                                          : 'bg-slate-50 text-slate-700 transition duration-150 ease-out hover:-translate-y-0.5 hover:bg-brand-surface-soft hover:shadow-sm hover:shadow-[var(--brand-shadow-md)] active:translate-y-0'
                                     }`}
                                   >
                                     <span>{slot}</span>
@@ -364,7 +364,7 @@ export default function TherapistDetailPage() {
                       <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500">
                         Summary
                       </p>
-                      <div className="mt-3 rounded-xl border border-pink-100 bg-[#FFF7F9] p-3 text-xs sm:text-sm">
+                      <div className="mt-3 rounded-xl border border-brand-border-subtle bg-brand-surface-soft p-3 text-xs sm:text-sm">
                         <div className="space-y-2">
                           <p>
                             <span className="font-semibold text-slate-700">Therapist:</span>{' '}
@@ -388,7 +388,7 @@ export default function TherapistDetailPage() {
                             onClick={() => navigate('/booking')}
                             className={`inline-flex items-center justify-center rounded-full px-6 py-2.5 text-sm font-semibold transition ${
                               canConfirm
-                                ? 'bg-linear-to-r from-[#BE123C] to-[#9D174D] text-white shadow-md shadow-pink-300/70 hover:brightness-110'
+                                ? 'bg-linear-to-r from-brand-primary to-brand-primary-deep text-white shadow-[var(--brand-shadow-lg)] hover:brightness-110'
                                 : 'bg-slate-200 text-slate-400 cursor-not-allowed'
                             }`}
                           >
@@ -397,7 +397,7 @@ export default function TherapistDetailPage() {
                           <button
                             type="button"
                             onClick={() => setOpenBooking(false)}
-                            className="inline-flex items-center justify-center rounded-full border border-pink-200 bg-white/70 px-6 py-2.5 text-sm font-semibold text-slate-700 transition hover:border-[#BE123C]/60 hover:bg-[#FFF7F9]"
+                            className="inline-flex items-center justify-center rounded-full border border-brand-border bg-white/70 px-6 py-2.5 text-sm font-semibold text-slate-700 transition hover:border-brand-primary/60 hover:bg-brand-surface-soft"
                           >
                             Tutup
                           </button>
@@ -414,7 +414,7 @@ export default function TherapistDetailPage() {
                       <button
                         type="button"
                         onClick={handleOpenBooking}
-                        className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-6 py-2.5 text-sm font-semibold text-white shadow-md shadow-pink-300/70 transition-all duration-200 ease-out hover:brightness-110 hover:shadow-lg hover:shadow-pink-300/80 active:scale-95"
+                        className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-6 py-2.5 text-sm font-semibold text-white shadow-[var(--brand-shadow-lg)] transition-all duration-200 ease-out hover:brightness-110 hover:shadow-[var(--brand-shadow-lg)] active:scale-95"
                       >
                         Book therapist ini
                       </button>

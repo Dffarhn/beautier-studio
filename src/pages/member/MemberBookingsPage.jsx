@@ -19,9 +19,9 @@ function statusPillClass(status) {
     return 'border-emerald-200 bg-emerald-50 text-emerald-700'
   }
   if (s.includes('scheduled') || s.includes('upcoming')) {
-    return 'border-pink-200 bg-[#FFF7F9] text-[#BE123C]'
+    return 'border-brand-border bg-brand-surface-soft text-brand-primary'
   }
-  return 'border-pink-100 bg-white text-slate-700'
+  return 'border-brand-border-subtle bg-white text-slate-700'
 }
 
 export default function MemberBookingsPage() {
@@ -78,19 +78,19 @@ export default function MemberBookingsPage() {
   }
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
+    <div className="flex min-h-screen flex-col bg-brand-surface-soft">
       <Navbar />
 
-      <main className="mt-16 flex-1 border-b border-pink-100/40 bg-[#FFF7F9] py-10 sm:py-14">
+      <main className="mt-16 flex-1 border-b border-brand-border-subtle/60 bg-brand-surface-soft py-10 sm:py-14">
         <div className="mx-auto max-w-6xl space-y-10 px-4 sm:px-6 lg:px-8">
-          <section className="rounded-3xl bg-white/70 p-6 shadow-sm ring-1 ring-pink-100/70 backdrop-blur">
+          <section className="rounded-3xl bg-white/70 p-6 shadow-sm ring-1 ring-brand-border-subtle/80 backdrop-blur">
             <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
               <div className="flex items-center gap-4">
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-linear-to-r from-[#BE123C] to-[#9D174D] text-sm font-bold text-white shadow-sm shadow-pink-300/50">
+                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-linear-to-r from-brand-primary to-brand-primary-deep text-sm font-bold text-white shadow-sm shadow-[var(--brand-shadow-md)]">
                   {safeMember.initial}
                 </div>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-primary">
                     Member Area
                   </p>
                   <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
@@ -100,7 +100,7 @@ export default function MemberBookingsPage() {
               </div>
 
               <div className="flex flex-wrap items-center gap-3">
-                <div className="rounded-2xl border border-pink-100 bg-white px-4 py-2">
+                <div className="rounded-2xl border border-brand-border-subtle bg-white px-4 py-2">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
                     Member ID
                   </p>
@@ -110,7 +110,7 @@ export default function MemberBookingsPage() {
                 </div>
                 <Link
                   to="/memberarea"
-                  className="inline-flex items-center justify-center rounded-full border border-pink-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-[#BE123C]/60 hover:bg-[#FFF7F9] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4]"
+                  className="inline-flex items-center justify-center rounded-full border border-brand-border bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-brand-primary/60 hover:bg-brand-surface-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring"
                 >
                   Kembali
                 </Link>
@@ -130,7 +130,7 @@ export default function MemberBookingsPage() {
               </div>
               <div className="flex flex-wrap gap-2">
                 {sortedBookings.length > 0 ? (
-                  <span className="inline-flex items-center rounded-full border border-pink-100 bg-white px-4 py-2 text-sm font-semibold text-slate-700">
+                  <span className="inline-flex items-center rounded-full border border-brand-border-subtle bg-white px-4 py-2 text-sm font-semibold text-slate-700">
                     {sortedBookings.length} booking
                   </span>
                 ) : null}
@@ -139,14 +139,14 @@ export default function MemberBookingsPage() {
 
             <div className="mt-6 space-y-3">
               {sortedBookings.length === 0 ? (
-                <div className="rounded-2xl border border-pink-100 bg-white p-5 text-sm text-slate-600">
+                <div className="rounded-2xl border border-brand-border-subtle bg-white p-5 text-sm text-slate-600">
                   Belum ada history booking.
                 </div>
               ) : (
                 sortedBookings.map((b) => (
                   <article
                     key={b.id}
-                    className="flex flex-col gap-3 rounded-2xl border border-pink-100 bg-white p-5 sm:flex-row sm:items-center sm:justify-between"
+                    className="flex flex-col gap-3 rounded-2xl border border-brand-border-subtle bg-white p-5 sm:flex-row sm:items-center sm:justify-between"
                   >
                     <div className="space-y-1">
                       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">

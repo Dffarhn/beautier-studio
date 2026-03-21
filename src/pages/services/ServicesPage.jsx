@@ -6,13 +6,13 @@ import { services } from '../home/mockData.js'
 
 export default function ServicesPage() {
   return (
-    <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
+    <div className="flex min-h-screen flex-col bg-brand-surface-soft">
       <Navbar />
-      <main className="mt-16 flex-1 border-b border-pink-100/40">
-        <section className="bg-[#FFF7F9] py-10 sm:py-14">
+      <main className="mt-16 flex-1 border-b border-brand-border-subtle/60">
+        <section className="bg-brand-surface-soft py-10 sm:py-14">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl space-y-3">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
                 Services
               </p>
               <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
@@ -29,10 +29,10 @@ export default function ServicesPage() {
                 <Link
                   key={service.id}
                   to={`/services/${service.id}`}
-                  className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white/90 shadow-sm shadow-pink-100/60 ring-1 ring-pink-100 transition hover:-translate-y-1 hover:shadow-md hover:shadow-pink-200/80"
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white/90 shadow-[var(--brand-shadow-sm)] ring-1 ring-brand-border-subtle transition hover:-translate-y-1 hover:shadow-[var(--brand-shadow-md)]"
                 >
                   <div className="relative">
-                    <div className="aspect-4/3 w-full bg-pink-50">
+                    <div className="aspect-4/3 w-full bg-brand-surface-soft">
                       <img
                         src={service.image}
                         alt={service.name}
@@ -41,7 +41,7 @@ export default function ServicesPage() {
                       />
                     </div>
                     <div className="absolute inset-0 bg-linear-to-t from-slate-950/35 via-slate-950/5 to-transparent" />
-                    <div className="absolute left-3 top-3 inline-flex items-center rounded-full bg-white/85 px-3 py-1 text-[11px] font-semibold text-[#BE123C] shadow-sm shadow-pink-100">
+                    <div className="absolute left-3 top-3 inline-flex items-center rounded-full bg-white/85 px-3 py-1 text-[11px] font-semibold text-brand-primary shadow-sm shadow-[var(--brand-shadow-sm)]">
                       {service.name}
                     </div>
                   </div>
@@ -55,7 +55,7 @@ export default function ServicesPage() {
                     <p className="mt-1 text-sm font-semibold text-slate-900">
                       Rp {service.price.toLocaleString('id-ID')}
                     </p>
-                    <span className="mt-3 inline-flex w-fit items-center text-[11px] font-semibold text-[#BE123C] group-hover:text-[#9D174D]">
+                    <span className="mt-3 inline-flex w-fit items-center text-[11px] font-semibold text-brand-primary group-hover:text-brand-primary-deep">
                       View Detail
                       <span className="ml-1 text-[9px]">↗</span>
                     </span>

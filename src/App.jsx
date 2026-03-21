@@ -18,7 +18,7 @@ function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <div className="min-h-screen bg-[color:var(--brand-base-2)] text-slate-900">
+      <div className="min-h-screen bg-brand-base-2 text-slate-900">
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/services" element={<ServicesPage />} />

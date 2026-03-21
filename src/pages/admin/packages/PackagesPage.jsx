@@ -103,7 +103,7 @@ export default function PackagesPage({ packages, sortedBookings }) {
 
   return (
     <div className="space-y-6">
-      <div className="rounded-3xl border border-pink-100/60 bg-white/70 p-6 backdrop-blur">
+      <div className="rounded-3xl border border-brand-border-subtle/70 bg-white/70 p-6 backdrop-blur">
         <h1 className="text-2xl font-semibold text-slate-900">
           Packages Management (Dummy, Read-only)
         </h1>
@@ -114,56 +114,56 @@ export default function PackagesPage({ packages, sortedBookings }) {
 
       {/* STAT CARDS */}
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Total packages
           </p>
-          <p className="mt-2 text-xl font-semibold text-[#BE123C]">
+          <p className="mt-2 text-xl font-semibold text-brand-primary">
             {packageStats.totalPackages}
           </p>
         </div>
 
-        <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Best choice
           </p>
-          <p className="mt-2 text-xl font-semibold text-[#BE123C]">
+          <p className="mt-2 text-xl font-semibold text-brand-primary">
             {packageStats.recommendedCount}
           </p>
         </div>
 
-        <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Booking completed
           </p>
-          <p className="mt-2 text-xl font-semibold text-[#BE123C]">
+          <p className="mt-2 text-xl font-semibold text-brand-primary">
             {packageStats.bookingCompleted}
           </p>
         </div>
 
-        <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Revenue (dummy)
           </p>
-          <p className="mt-2 text-lg font-semibold text-[#BE123C]">
+          <p className="mt-2 text-lg font-semibold text-brand-primary">
             {formatRp(packageStats.bookingRevenue)}
           </p>
         </div>
       </div>
 
-      <div className="rounded-3xl border border-pink-100 bg-white p-6">
+      <div className="rounded-3xl border border-brand-border-subtle bg-white p-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h2 className="text-lg font-semibold text-slate-900">Packages</h2>
           <button
             type="button"
             onClick={() => window.alert('MVP read-only: Add Package')}
-            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110"
+            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110"
           >
             + Add Package
           </button>
         </div>
 
-        <div className="mt-5 rounded-3xl border border-pink-100 bg-[#FFF7F9] p-4">
+        <div className="mt-5 rounded-3xl border border-brand-border-subtle bg-brand-surface-soft p-4">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex-1">
               <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
@@ -174,20 +174,20 @@ export default function PackagesPage({ packages, sortedBookings }) {
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="Cari package (name/desc...)"
-                  className="w-full rounded-xl border border-pink-100 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                  className="w-full rounded-xl border border-brand-border-subtle bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                 />
 
                 <select
                   value={durationFilter}
                   onChange={(e) => setDurationFilter(e.target.value)}
-                  className="w-full sm:w-44 rounded-xl border border-pink-100 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                  className="w-full sm:w-44 rounded-xl border border-brand-border-subtle bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                 >
                   <option value="all">All duration</option>
                   <option value="2jam">2 jam</option>
                   <option value="3jam">3 jam</option>
                 </select>
 
-                <label className="flex items-center gap-2 rounded-xl border border-pink-100 bg-white px-3 py-2 text-sm text-slate-900">
+                <label className="flex items-center gap-2 rounded-xl border border-brand-border-subtle bg-white px-3 py-2 text-sm text-slate-900">
                   <input
                     type="checkbox"
                     checked={recommendedOnly}
@@ -209,7 +209,7 @@ export default function PackagesPage({ packages, sortedBookings }) {
                   setRecommendedOnly(false)
                   setDurationFilter('all')
                 }}
-                className="mt-2 inline-flex items-center justify-center rounded-xl border border-pink-200 bg-white px-4 py-2 text-xs font-semibold text-[#BE123C] hover:bg-[#FFF7F9]"
+                className="mt-2 inline-flex items-center justify-center rounded-xl border border-brand-border bg-white px-4 py-2 text-xs font-semibold text-brand-primary hover:bg-brand-surface-soft"
               >
                 Reset
               </button>
@@ -221,9 +221,9 @@ export default function PackagesPage({ packages, sortedBookings }) {
           {filteredPackages.map((pkg) => (
             <article
               key={pkg.id}
-              className="flex flex-col overflow-hidden rounded-2xl border border-pink-100 bg-[#FFF7F9]"
+              className="flex flex-col overflow-hidden rounded-2xl border border-brand-border-subtle bg-brand-surface-soft"
             >
-              <div className="flex h-28 w-full items-center justify-center overflow-hidden bg-white shadow-sm ring-1 ring-pink-100 sm:h-32">
+              <div className="flex h-28 w-full items-center justify-center overflow-hidden bg-white shadow-sm ring-1 ring-brand-border-subtle sm:h-32">
                 <img
                   src={pkg.image}
                   alt={pkg.name}
@@ -238,7 +238,7 @@ export default function PackagesPage({ packages, sortedBookings }) {
                     {pkg.name}
                   </p>
                   {pkg.recommended ? (
-                    <span className="inline-flex items-center rounded-full bg-white/90 px-2 py-0.5 text-[11px] font-semibold text-[#BE123C] ring-1 ring-pink-100">
+                    <span className="inline-flex items-center rounded-full bg-white/90 px-2 py-0.5 text-[11px] font-semibold text-brand-primary ring-1 ring-brand-border-subtle">
                       Best Choice
                     </span>
                   ) : null}
@@ -256,7 +256,7 @@ export default function PackagesPage({ packages, sortedBookings }) {
                     {(pkg.items || []).map((item) => (
                       <span
                         key={`${pkg.id}-${item}`}
-                        className="inline-flex items-center rounded-full bg-white/90 px-2 py-0.5 text-[11px] font-semibold text-slate-700 ring-1 ring-pink-100"
+                        className="inline-flex items-center rounded-full bg-white/90 px-2 py-0.5 text-[11px] font-semibold text-slate-700 ring-1 ring-brand-border-subtle"
                       >
                         {item}
                       </span>
@@ -279,20 +279,20 @@ export default function PackagesPage({ packages, sortedBookings }) {
                   <button
                     type="button"
                     onClick={() => window.alert(`MVP read-only: Edit ${pkg.name}`)}
-                    className="rounded-full border border-pink-200 bg-white px-2 py-1 text-[11px] font-semibold text-[#BE123C] hover:bg-white"
+                    className="rounded-full border border-brand-border bg-white px-2 py-1 text-[11px] font-semibold text-brand-primary hover:bg-white"
                   >
                     Edit
                   </button>
                   <button
                     type="button"
                     onClick={() => window.alert(`MVP read-only: Delete ${pkg.name}`)}
-                    className="rounded-full border border-pink-200 bg-white px-2 py-1 text-[11px] font-semibold text-[#BE123C] hover:bg-white"
+                    className="rounded-full border border-brand-border bg-white px-2 py-1 text-[11px] font-semibold text-brand-primary hover:bg-white"
                   >
                     Delete
                   </button>
                   <Link
                     to={`/admin/packages/${pkg.id}`}
-                    className="rounded-full border border-pink-200 bg-[#FFF7F9] px-2 py-1 text-[11px] font-semibold text-slate-700 hover:bg-white"
+                    className="rounded-full border border-brand-border bg-brand-surface-soft px-2 py-1 text-[11px] font-semibold text-slate-700 hover:bg-white"
                   >
                     Detail
                   </Link>

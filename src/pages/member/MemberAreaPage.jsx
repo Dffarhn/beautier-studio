@@ -121,9 +121,9 @@ function statusPillClass(status) {
     return 'border-emerald-200 bg-emerald-50 text-emerald-700'
   }
   if (s.includes('scheduled') || s.includes('upcoming')) {
-    return 'border-pink-200 bg-[#FFF7F9] text-[#BE123C]'
+    return 'border-brand-border bg-brand-surface-soft text-brand-primary'
   }
-  return 'border-pink-100 bg-white text-slate-700'
+  return 'border-brand-border-subtle bg-white text-slate-700'
 }
 
 export default function MemberAreaPage() {
@@ -310,20 +310,20 @@ export default function MemberAreaPage() {
   }
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
+    <div className="flex min-h-screen flex-col bg-brand-surface-soft">
       <Navbar />
 
-      <main className="mt-16 flex-1 border-b border-pink-100/40 bg-[#FFF7F9] py-10 sm:py-14">
+      <main className="mt-16 flex-1 border-b border-brand-border-subtle/60 bg-brand-surface-soft py-10 sm:py-14">
         <div className="mx-auto max-w-6xl space-y-12 px-4 sm:px-6 lg:px-8">
           {/* Greeting + membership card */}
-          <section className="rounded-3xl bg-white/70 p-6 shadow-sm ring-1 ring-pink-100/70 backdrop-blur">
+          <section className="rounded-3xl bg-white/70 p-6 shadow-sm ring-1 ring-brand-border-subtle/80 backdrop-blur">
             <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
               <div className="flex items-center gap-4">
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-linear-to-r from-[#BE123C] to-[#9D174D] text-sm font-bold text-white shadow-sm shadow-pink-300/50">
+                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-linear-to-r from-brand-primary to-brand-primary-deep text-sm font-bold text-white shadow-sm shadow-[var(--brand-shadow-md)]">
                   {safeMember.initial}
                 </div>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-primary">
                     Member Area
                   </p>
                   <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
@@ -333,18 +333,18 @@ export default function MemberAreaPage() {
               </div>
 
               <div className="flex flex-wrap items-center gap-3">
-                <div className="rounded-2xl border border-pink-100 bg-[#FFF7F9] px-4 py-2">
+                <div className="rounded-2xl border border-brand-border-subtle bg-brand-surface-soft px-4 py-2">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
                     Tier
                   </p>
-                  <p className="mt-1 text-sm font-semibold text-[#BE123C]">
+                  <p className="mt-1 text-sm font-semibold text-brand-primary">
                     {safeMember.tier}
                   </p>
                 </div>
                 <button
                   type="button"
                   onClick={() => setShowPointsModal(true)}
-                  className="rounded-2xl border border-pink-100 bg-white px-4 py-2 text-left transition hover:border-[#BE123C]/50 hover:bg-[#FFF7F9]"
+                  className="rounded-2xl border border-brand-border-subtle bg-white px-4 py-2 text-left transition hover:border-brand-primary/50 hover:bg-brand-surface-soft"
                 >
                   <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
                     Points
@@ -356,7 +356,7 @@ export default function MemberAreaPage() {
                     Klik untuk lihat riwayat
                   </p>
                 </button>
-                <div className="w-full sm:w-auto rounded-2xl border border-pink-100 bg-white px-4 py-2">
+                <div className="w-full sm:w-auto rounded-2xl border border-brand-border-subtle bg-white px-4 py-2">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
                     Member ID
                   </p>
@@ -368,7 +368,7 @@ export default function MemberAreaPage() {
             </div>
 
             {tierProgress && (
-              <div className="mt-5 space-y-2 rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4">
+              <div className="mt-5 space-y-2 rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4">
                 <div className="flex items-center justify-between text-xs sm:text-sm">
                   <p className="font-semibold text-slate-700">
                     Menuju tier {tierProgress.nextTierName}
@@ -378,9 +378,9 @@ export default function MemberAreaPage() {
                     booking completed
                   </p>
                 </div>
-                <div className="h-2 overflow-hidden rounded-full bg-pink-100">
+                <div className="h-2 overflow-hidden rounded-full bg-brand-border-subtle">
                   <div
-                    className="h-full rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D]"
+                    className="h-full rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep"
                     style={{ width: `${Math.round(tierProgress.progressRatio * 100)}%` }}
                   />
                 </div>
@@ -401,7 +401,7 @@ export default function MemberAreaPage() {
               <button
                 type="button"
                 onClick={handleRedeemPoints}
-                className="inline-flex items-center justify-center rounded-full border border-pink-200 bg-white px-4 py-2 text-xs font-semibold text-slate-700 shadow-sm transition hover:border-[#BE123C]/60 hover:bg-[#FFF7F9]"
+                className="inline-flex items-center justify-center rounded-full border border-brand-border bg-white px-4 py-2 text-xs font-semibold text-slate-700 shadow-sm transition hover:border-brand-primary/60 hover:bg-brand-surface-soft"
               >
                 Tukar 100 pts → Voucher Rp 25.000
               </button>
@@ -410,10 +410,10 @@ export default function MemberAreaPage() {
 
           {/* Discounts for you */}
           <section>
-            <div className="rounded-3xl bg-white/70 p-6 shadow-sm ring-1 ring-pink-100/70 backdrop-blur">
+            <div className="rounded-3xl bg-white/70 p-6 shadow-sm ring-1 ring-brand-border-subtle/80 backdrop-blur">
               <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
                 <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
                     Your Discounts
                   </p>
                   <h2 className="mt-1 text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl">
@@ -426,7 +426,7 @@ export default function MemberAreaPage() {
               </div>
 
               {visibleDiscounts.length === 0 ? (
-                <div className="mt-5 rounded-2xl border border-pink-100 bg-[#FFF7F9] p-5 text-sm text-slate-600">
+                <div className="mt-5 rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-5 text-sm text-slate-600">
                   Belum ada discount yang aktif untuk tier kamu.
                 </div>
               ) : (
@@ -436,7 +436,7 @@ export default function MemberAreaPage() {
                     const pill =
                       status === 'Active'
                         ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
-                        : 'border-pink-200 bg-[#FFF7F9] text-[#BE123C]'
+                        : 'border-brand-border bg-brand-surface-soft text-brand-primary'
 
                     const discLine =
                       d.type === 'percent'
@@ -452,7 +452,7 @@ export default function MemberAreaPage() {
                     return (
                       <article
                         key={d.id}
-                        className="rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4"
+                        className="rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4"
                       >
                         <div className="flex items-start justify-between gap-3">
                           <div className="min-w-0">
@@ -490,14 +490,14 @@ export default function MemberAreaPage() {
                         </div>
                         <div className="mt-3 flex flex-wrap items-center gap-2">
                           {d.source === 'points' ? (
-                            <span className="inline-flex items-center rounded-full bg-white px-3 py-1 text-[11px] font-semibold text-[#BE123C]">
+                            <span className="inline-flex items-center rounded-full bg-white px-3 py-1 text-[11px] font-semibold text-brand-primary">
                               Dari points
                             </span>
                           ) : null}
                           <button
                             type="button"
                             onClick={() => handleUseDiscount(d)}
-                            className="inline-flex items-center justify-center rounded-full bg-white px-3 py-1 text-[11px] font-semibold text-slate-700 shadow-sm transition hover:bg-[#FFF7F9]"
+                            className="inline-flex items-center justify-center rounded-full bg-white px-3 py-1 text-[11px] font-semibold text-slate-700 shadow-sm transition hover:bg-brand-surface-soft"
                           >
                             Pakai saat booking
                           </button>
@@ -514,7 +514,7 @@ export default function MemberAreaPage() {
           <section>
             <div className="flex flex-wrap items-end justify-between gap-3">
               <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#BE123C]">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-primary">
                   For You
                 </p>
                 <h2 className="mt-1 text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl">
@@ -523,7 +523,7 @@ export default function MemberAreaPage() {
               </div>
               <Link
                 to="/booking"
-                className="inline-flex items-center justify-center rounded-full border border-pink-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-[#BE123C]/60 hover:bg-[#FFF7F9] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4]"
+                className="inline-flex items-center justify-center rounded-full border border-brand-border bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-brand-primary/60 hover:bg-brand-surface-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring"
               >
                 Book Now
               </Link>
@@ -533,9 +533,9 @@ export default function MemberAreaPage() {
               {services.slice(0, 3).map((svc) => (
                 <article
                   key={svc.id}
-                  className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-pink-100/70"
+                  className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-brand-border-subtle/80"
                 >
-                  <div className="relative h-40 overflow-hidden bg-pink-50">
+                  <div className="relative h-40 overflow-hidden bg-brand-surface-soft">
                     <img
                       src={svc.image}
                       alt={svc.name}
@@ -543,7 +543,7 @@ export default function MemberAreaPage() {
                       loading="lazy"
                     />
                     <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-slate-950/45 via-slate-950/10 to-transparent" />
-                    <div className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold text-[#BE123C] shadow-sm">
+                    <div className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold text-brand-primary shadow-sm">
                       Service
                     </div>
                   </div>
@@ -567,7 +567,7 @@ export default function MemberAreaPage() {
                         <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
                           Harga
                         </p>
-                        <p className="mt-1 text-sm font-semibold text-[#BE123C]">
+                        <p className="mt-1 text-sm font-semibold text-brand-primary">
                           Rp {svc.price.toLocaleString('id-ID')}
                         </p>
                       </div>
@@ -575,7 +575,7 @@ export default function MemberAreaPage() {
 
                     <Link
                       to="/booking"
-                      className="mt-4 inline-flex w-full items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110"
+                      className="mt-4 inline-flex w-full items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110"
                     >
                       Book Now
                     </Link>
@@ -598,7 +598,7 @@ export default function MemberAreaPage() {
               {packages.map((pkg) => (
                 <article
                   key={pkg.id}
-                  className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-pink-100/70"
+                  className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-brand-border-subtle/80"
                 >
                   <div className="relative h-40 overflow-hidden bg-slate-200">
                     <img
@@ -609,7 +609,7 @@ export default function MemberAreaPage() {
                     />
                     <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-slate-950/45 via-slate-950/10 to-transparent" />
                     {pkg.recommended && (
-                      <div className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold text-[#BE123C] shadow-sm">
+                      <div className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold text-brand-primary shadow-sm">
                         Best Choice
                       </div>
                     )}
@@ -634,7 +634,7 @@ export default function MemberAreaPage() {
                         <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
                           Harga
                         </p>
-                        <p className="mt-1 text-sm font-semibold text-[#BE123C]">
+                        <p className="mt-1 text-sm font-semibold text-brand-primary">
                           Rp {pkg.price.toLocaleString('id-ID')}
                         </p>
                       </div>
@@ -642,7 +642,7 @@ export default function MemberAreaPage() {
 
                     <Link
                       to="/booking"
-                      className="mt-4 inline-flex w-full items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110"
+                      className="mt-4 inline-flex w-full items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110"
                     >
                       Book Now
                     </Link>
@@ -667,14 +667,14 @@ export default function MemberAreaPage() {
                 {sortedBookings.length > 5 ? (
                   <Link
                     to="/memberarea/bookings"
-                    className="inline-flex items-center justify-center rounded-full border border-pink-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-[#BE123C]/60 hover:bg-[#FFF7F9] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4]"
+                    className="inline-flex items-center justify-center rounded-full border border-brand-border bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-brand-primary/60 hover:bg-brand-surface-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring"
                   >
                     Lihat semua
                   </Link>
                 ) : null}
                 <Link
                   to="/booking"
-                  className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9A8D4]"
+                  className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-ring"
                 >
                   Ulangi Booking
                 </Link>
@@ -688,8 +688,8 @@ export default function MemberAreaPage() {
                   onClick={() => setStatusFilter('all')}
                   className={`rounded-full border px-3 py-1 font-semibold ${
                     statusFilter === 'all'
-                      ? 'border-[#BE123C] bg-[#FFF7F9] text-[#BE123C]'
-                      : 'border-pink-200 bg-white text-slate-700'
+                      ? 'border-brand-primary bg-brand-surface-soft text-brand-primary'
+                      : 'border-brand-border bg-white text-slate-700'
                   }`}
                 >
                   Semua
@@ -699,8 +699,8 @@ export default function MemberAreaPage() {
                   onClick={() => setStatusFilter('scheduled')}
                   className={`rounded-full border px-3 py-1 font-semibold ${
                     statusFilter === 'scheduled'
-                      ? 'border-[#BE123C] bg-[#FFF7F9] text-[#BE123C]'
-                      : 'border-pink-200 bg-white text-slate-700'
+                      ? 'border-brand-primary bg-brand-surface-soft text-brand-primary'
+                      : 'border-brand-border bg-white text-slate-700'
                   }`}
                 >
                   Upcoming/Scheduled
@@ -710,8 +710,8 @@ export default function MemberAreaPage() {
                   onClick={() => setStatusFilter('completed')}
                   className={`rounded-full border px-3 py-1 font-semibold ${
                     statusFilter === 'completed'
-                      ? 'border-[#BE123C] bg-[#FFF7F9] text-[#BE123C]'
-                      : 'border-pink-200 bg-white text-slate-700'
+                      ? 'border-brand-primary bg-brand-surface-soft text-brand-primary'
+                      : 'border-brand-border bg-white text-slate-700'
                   }`}
                 >
                   Completed
@@ -722,7 +722,7 @@ export default function MemberAreaPage() {
                 <select
                   value={sortKey}
                   onChange={(e) => setSortKey(e.target.value)}
-                  className="rounded-full border border-pink-200 bg-white px-3 py-1 text-xs sm:text-sm"
+                  className="rounded-full border border-brand-border bg-white px-3 py-1 text-xs sm:text-sm"
                 >
                   <option value="dateDesc">Terbaru</option>
                   <option value="dateAsc">Terlama</option>
@@ -732,7 +732,7 @@ export default function MemberAreaPage() {
 
             <div className="mt-6 space-y-3">
               {recentBookings.length === 0 ? (
-                <div className="rounded-2xl border border-pink-100 bg-white p-5 text-sm text-slate-600">
+                <div className="rounded-2xl border border-brand-border-subtle bg-white p-5 text-sm text-slate-600">
                   <p className="font-semibold text-slate-800">
                     Kamu belum punya history booking.
                   </p>
@@ -742,7 +742,7 @@ export default function MemberAreaPage() {
                   </p>
                   <Link
                     to="/booking"
-                    className="mt-4 inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110"
+                    className="mt-4 inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110"
                   >
                     Mulai Booking Pertama
                   </Link>
@@ -751,7 +751,7 @@ export default function MemberAreaPage() {
                 recentBookings.map((b) => (
                   <article
                     key={b.id}
-                    className="flex flex-col gap-3 rounded-2xl border border-pink-100 bg-white p-5 sm:flex-row sm:items-center sm:justify-between"
+                    className="flex flex-col gap-3 rounded-2xl border border-brand-border-subtle bg-white p-5 sm:flex-row sm:items-center sm:justify-between"
                     onClick={() => handleOpenBookingDetail(b)}
                   >
                     <div className="space-y-1">
@@ -784,10 +784,10 @@ export default function MemberAreaPage() {
 
       {showPointsModal && (
         <div className="fixed inset-0 z-30 flex items-center justify-center bg-slate-900/40 px-4">
-          <div className="max-h-[80vh] w-full max-w-md overflow-hidden rounded-3xl bg-white shadow-lg ring-1 ring-pink-100">
-            <div className="flex items-center justify-between border-b border-pink-100 px-5 py-3">
+          <div className="max-h-[80vh] w-full max-w-md overflow-hidden rounded-3xl bg-white shadow-lg ring-1 ring-brand-border-subtle">
+            <div className="flex items-center justify-between border-b border-brand-border-subtle px-5 py-3">
               <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#BE123C]">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-brand-primary">
                   Points History (Dummy)
                 </p>
                 <p className="text-sm font-semibold text-slate-900">
@@ -797,7 +797,7 @@ export default function MemberAreaPage() {
               <button
                 type="button"
                 onClick={() => setShowPointsModal(false)}
-                className="rounded-full border border-pink-100 bg-white px-3 py-1 text-xs font-semibold text-slate-700 hover:bg-[#FFF7F9]"
+                className="rounded-full border border-brand-border-subtle bg-white px-3 py-1 text-xs font-semibold text-slate-700 hover:bg-brand-surface-soft"
               >
                 Close
               </button>
@@ -812,7 +812,7 @@ export default function MemberAreaPage() {
                 pointHistory.map((item) => (
                   <div
                     key={item.id}
-                    className="flex items-center justify-between rounded-2xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-xs"
+                    className="flex items-center justify-between rounded-2xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-xs"
                   >
                     <div className="min-w-0">
                       <p className="font-semibold text-slate-800">
@@ -824,7 +824,7 @@ export default function MemberAreaPage() {
                     </div>
                     <p
                       className={`ml-3 shrink-0 font-semibold ${
-                        item.type === 'earn' ? 'text-emerald-600' : 'text-[#BE123C]'
+                        item.type === 'earn' ? 'text-emerald-600' : 'text-brand-primary'
                       }`}
                     >
                       {item.type === 'earn' ? '+' : '-'}
@@ -840,13 +840,13 @@ export default function MemberAreaPage() {
 
       {selectedBooking && (
         <div className="fixed inset-0 z-30 flex items-center justify-center bg-slate-900/40 px-4">
-          <div className="w-full max-w-md rounded-3xl bg-white shadow-lg ring-1 ring-pink-100">
-            <div className="flex items-center justify-between border-b border-pink-100 px-5 py-3">
+          <div className="w-full max-w-md rounded-3xl bg-white shadow-lg ring-1 ring-brand-border-subtle">
+            <div className="flex items-center justify-between border-b border-brand-border-subtle px-5 py-3">
               <p className="text-sm font-semibold text-slate-900">Detail Booking (Dummy)</p>
               <button
                 type="button"
                 onClick={handleCloseBookingDetail}
-                className="rounded-full border border-pink-100 bg-white px-3 py-1 text-xs font-semibold text-slate-700 hover:bg-[#FFF7F9]"
+                className="rounded-full border border-brand-border-subtle bg-white px-3 py-1 text-xs font-semibold text-slate-700 hover:bg-brand-surface-soft"
               >
                 Close
               </button>

@@ -336,7 +336,7 @@ export default function CustomerPage() {
 
   return (
     <div className="space-y-6">
-      <div className="rounded-3xl border border-pink-100/60 bg-white/70 p-6 backdrop-blur">
+      <div className="rounded-3xl border border-brand-border-subtle/70 bg-white/70 p-6 backdrop-blur">
         <h1 className="text-2xl font-semibold text-slate-900">
           Customers Analytics (Dummy)
         </h1>
@@ -348,20 +348,20 @@ export default function CustomerPage() {
 
       {/* STAT CARDS */}
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Total customers
           </p>
-          <p className="mt-2 text-xl font-semibold text-[#BE123C]">
+          <p className="mt-2 text-xl font-semibold text-brand-primary">
             {stats.totalCustomers}
           </p>
         </div>
 
-        <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Total visits
           </p>
-          <p className="mt-2 text-xl font-semibold text-[#BE123C]">
+          <p className="mt-2 text-xl font-semibold text-brand-primary">
             {stats.totalVisits}
           </p>
         </div>
@@ -375,17 +375,17 @@ export default function CustomerPage() {
           </p>
         </div>
 
-        <div className="rounded-3xl border border-pink-100 bg-white p-4 shadow-sm">
+        <div className="rounded-3xl border border-brand-border-subtle bg-white p-4 shadow-sm">
           <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Revenue (dummy)
           </p>
-          <p className="mt-2 text-lg font-semibold text-[#BE123C]">
+          <p className="mt-2 text-lg font-semibold text-brand-primary">
             {formatRp(stats.revenue)}
           </p>
         </div>
       </div>
 
-      <div className="rounded-3xl border border-pink-100 bg-white p-5">
+      <div className="rounded-3xl border border-brand-border-subtle bg-white p-5">
         <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <div className="flex-1">
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
@@ -396,13 +396,13 @@ export default function CustomerPage() {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Cari customer (nama/email/memberId/tier...)"
-                className="w-full rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="w-full rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
               />
 
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                className="w-full sm:w-56 rounded-xl border border-pink-100 bg-[#FFF7F9] px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                className="w-full sm:w-56 rounded-xl border border-brand-border-subtle bg-brand-surface-soft px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
               >
                 <option value="mostVisited">Sort: Paling banyak dikunjungi</option>
                 <option value="revenue">Sort: Revenue tertinggi</option>
@@ -424,8 +424,8 @@ export default function CustomerPage() {
                 onClick={() => setTimeFilter('today')}
                 className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
                   timeFilter === 'today'
-                    ? 'border-transparent bg-linear-to-r from-[#BE123C] to-[#9D174D] text-white shadow-sm shadow-pink-300/60'
-                    : 'border-pink-200 bg-white/70 text-slate-700 hover:bg-[#FFF7F9]'
+                    ? 'border-transparent bg-linear-to-r from-brand-primary to-brand-primary-deep text-white shadow-[var(--brand-shadow-md)]'
+                    : 'border-brand-border bg-white/70 text-slate-700 hover:bg-brand-surface-soft'
                 }`}
                 aria-pressed={timeFilter === 'today'}
               >
@@ -436,8 +436,8 @@ export default function CustomerPage() {
                 onClick={() => setTimeFilter('7days')}
                 className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
                   timeFilter === '7days'
-                    ? 'border-transparent bg-linear-to-r from-[#BE123C] to-[#9D174D] text-white shadow-sm shadow-pink-300/60'
-                    : 'border-pink-200 bg-white/70 text-slate-700 hover:bg-[#FFF7F9]'
+                    ? 'border-transparent bg-linear-to-r from-brand-primary to-brand-primary-deep text-white shadow-[var(--brand-shadow-md)]'
+                    : 'border-brand-border bg-white/70 text-slate-700 hover:bg-brand-surface-soft'
                 }`}
                 aria-pressed={timeFilter === '7days'}
               >
@@ -448,8 +448,8 @@ export default function CustomerPage() {
                 onClick={() => setTimeFilter('all')}
                 className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
                   timeFilter === 'all'
-                    ? 'border-transparent bg-linear-to-r from-[#BE123C] to-[#9D174D] text-white shadow-sm shadow-pink-300/60'
-                    : 'border-pink-200 bg-white/70 text-slate-700 hover:bg-[#FFF7F9]'
+                    ? 'border-transparent bg-linear-to-r from-brand-primary to-brand-primary-deep text-white shadow-[var(--brand-shadow-md)]'
+                    : 'border-brand-border bg-white/70 text-slate-700 hover:bg-brand-surface-soft'
                 }`}
                 aria-pressed={timeFilter === 'all'}
               >
@@ -460,7 +460,7 @@ export default function CustomerPage() {
             <button
               type="button"
               onClick={() => setAddOpen((v) => !v)}
-              className="rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110"
+              className="rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110"
             >
               {addOpen ? 'Close' : '+ Add Customer'}
             </button>
@@ -468,7 +468,7 @@ export default function CustomerPage() {
         </div>
 
         {addOpen && (
-          <div className="mt-4 rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4">
+          <div className="mt-4 rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
               <div className="flex-1 space-y-2">
                 <label className="block">
@@ -478,7 +478,7 @@ export default function CustomerPage() {
                   <input
                     value={newName}
                     onChange={(e) => setNewName(e.target.value)}
-                    className="mt-2 w-full rounded-xl border border-pink-100 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                    className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                     placeholder="mis. Dinda"
                   />
                 </label>
@@ -489,7 +489,7 @@ export default function CustomerPage() {
                   <input
                     value={newEmail}
                     onChange={(e) => setNewEmail(e.target.value)}
-                    className="mt-2 w-full rounded-xl border border-pink-100 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                    className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                     placeholder="mis. dinda@example.com"
                   />
                 </label>
@@ -503,7 +503,7 @@ export default function CustomerPage() {
                   <select
                     value={newTier}
                     onChange={(e) => setNewTier(e.target.value)}
-                    className="mt-2 w-full rounded-xl border border-pink-100 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#BE123C]/50"
+                    className="mt-2 w-full rounded-xl border border-brand-border-subtle bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-brand-primary/50"
                   >
                     {tiers.map((t) => (
                       <option key={t} value={t}>
@@ -516,7 +516,7 @@ export default function CustomerPage() {
                 <button
                   type="button"
                   onClick={handleAddCustomer}
-                  className="w-full rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60 transition hover:brightness-110"
+                  className="w-full rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)] transition hover:brightness-110"
                 >
                   Save Customer
                 </button>
@@ -532,7 +532,7 @@ export default function CustomerPage() {
 
           <div className="mt-3 space-y-3">
             {filteredSortedCustomers.length === 0 ? (
-              <div className="rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4 text-sm text-slate-600">
+              <div className="rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4 text-sm text-slate-600">
                 Tidak ada customer yang cocok.
               </div>
             ) : (
@@ -541,12 +541,12 @@ export default function CustomerPage() {
                 return (
                   <div
                     key={c.id}
-                    className="flex flex-col gap-3 rounded-2xl border border-pink-100 bg-[#FFF7F9] p-4 sm:flex-row sm:items-center sm:justify-between"
+                    className="flex flex-col gap-3 rounded-2xl border border-brand-border-subtle bg-brand-surface-soft p-4 sm:flex-row sm:items-center sm:justify-between"
                   >
                     <div className="min-w-0 flex-1">
                       <div className="flex items-center gap-2">
-                        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white ring-1 ring-pink-100">
-                          <span className="text-sm font-semibold text-[#BE123C]">
+                        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white ring-1 ring-brand-border-subtle">
+                          <span className="text-sm font-semibold text-brand-primary">
                             {c.initial || c.name?.slice(0, 1)}
                           </span>
                         </div>
@@ -561,18 +561,18 @@ export default function CustomerPage() {
                       </div>
 
                       <div className="mt-2 flex flex-wrap gap-2">
-                        <span className="inline-flex items-center rounded-full border border-pink-200 bg-white px-2 py-0.5 text-[11px] font-semibold text-slate-700">
+                        <span className="inline-flex items-center rounded-full border border-brand-border bg-white px-2 py-0.5 text-[11px] font-semibold text-slate-700">
                           Tier: {c.tier}
                         </span>
                       </div>
                     </div>
 
                     <div className="flex flex-wrap items-center gap-3">
-                      <div className="rounded-2xl border border-pink-100 bg-white px-3 py-2">
+                      <div className="rounded-2xl border border-brand-border-subtle bg-white px-3 py-2">
                         <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
                           Visits
                         </p>
-                        <p className="mt-2 text-sm font-semibold text-[#BE123C]">
+                        <p className="mt-2 text-sm font-semibold text-brand-primary">
                           {a.totalVisits}
                         </p>
                       </div>
@@ -584,11 +584,11 @@ export default function CustomerPage() {
                           {a.completedVisits}
                         </p>
                       </div>
-                      <div className="rounded-2xl border border-pink-100 bg-white px-3 py-2">
+                      <div className="rounded-2xl border border-brand-border-subtle bg-white px-3 py-2">
                         <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
                           Revenue
                         </p>
-                        <p className="mt-2 text-sm font-semibold text-[#BE123C]">
+                        <p className="mt-2 text-sm font-semibold text-brand-primary">
                           {formatRp(a.revenue)}
                         </p>
                       </div>

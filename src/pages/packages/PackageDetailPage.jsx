@@ -27,11 +27,11 @@ export default function PackageDetailPage() {
 
   if (!pkg) {
     return (
-      <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
+      <div className="flex min-h-screen flex-col bg-brand-surface-soft">
         <Navbar />
         <main className="mt-16 flex-1 flex items-center justify-center px-4">
           <div className="max-w-md text-center text-slate-700">
-            <p className="text-sm font-semibold text-[#BE123C]">
+            <p className="text-sm font-semibold text-brand-primary">
               Package not found
             </p>
             <p className="mt-2 text-sm">
@@ -40,7 +40,7 @@ export default function PackageDetailPage() {
             </p>
             <Link
               to="/packages"
-              className="mt-4 inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-pink-300/60"
+              className="mt-4 inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-4 py-2 text-sm font-semibold text-white shadow-[var(--brand-shadow-md)]"
             >
               Kembali ke Packages
             </Link>
@@ -53,13 +53,13 @@ export default function PackageDetailPage() {
   }
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#FFF7F9]">
+    <div className="flex min-h-screen flex-col bg-brand-surface-soft">
       <Navbar />
-      <main className="mt-16 flex-1 border-b border-pink-100/40 bg-[#FFF7F9] py-14 sm:py-20">
+      <main className="mt-16 flex-1 border-b border-brand-border-subtle/60 bg-brand-surface-soft py-14 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:items-center">
             {/* Image side */}
-            <div className="relative overflow-hidden rounded-3xl bg-pink-50 shadow-md shadow-pink-100/90 ring-1 ring-pink-100/70 transition-all duration-300 ease-out hover:shadow-xl hover:shadow-pink-200/90">
+            <div className="relative overflow-hidden rounded-3xl bg-brand-surface-soft shadow-[var(--brand-shadow-md)] ring-1 ring-brand-border-subtle/80 transition-all duration-300 ease-out hover:shadow-[var(--brand-shadow-lg)]">
               <img
                 src={pkg.image}
                 alt={pkg.name}
@@ -68,7 +68,7 @@ export default function PackageDetailPage() {
               <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-slate-950/20 via-slate-950/5 to-transparent" />
               <div className="absolute left-4 top-4 flex flex-wrap gap-2">
                 {pkg.recommended && (
-                  <span className="inline-flex items-center rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-[#BE123C] shadow-sm shadow-pink-200/80">
+                  <span className="inline-flex items-center rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-brand-primary shadow-[var(--brand-shadow-sm)]">
                     Best Choice
                   </span>
                 )}
@@ -81,7 +81,7 @@ export default function PackageDetailPage() {
             {/* Content side */}
             <div className="space-y-6 text-sm text-slate-700">
               <div className="space-y-3">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-pink-500">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-brand-primary">
                   Package Detail
                 </p>
                 <h1 className="text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
@@ -106,7 +106,7 @@ export default function PackageDetailPage() {
                 </div>
               </div>
 
-              <div className="space-y-6 border-t border-pink-100/60 pt-4">
+              <div className="space-y-6 border-t border-brand-border-subtle/70 pt-4">
                 <div className="grid gap-4 text-xs sm:grid-cols-2 sm:text-sm">
                   <div>
                     <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400">
@@ -118,11 +118,11 @@ export default function PackageDetailPage() {
                     <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400">
                       Harga
                     </p>
-                    <div className="mt-2 rounded-xl bg-pink-50 px-4 py-3 text-slate-900 shadow-sm shadow-pink-100">
+                    <div className="mt-2 rounded-xl bg-brand-surface-soft px-4 py-3 text-slate-900 shadow-sm shadow-[var(--brand-shadow-sm)]">
                       <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-slate-500">
                         Mulai dari
                       </p>
-                      <p className="text-2xl font-semibold text-[#BE123C] sm:text-3xl">
+                      <p className="text-2xl font-semibold text-brand-primary sm:text-3xl">
                         Rp {pkg.price.toLocaleString('id-ID')}
                       </p>
                     </div>
@@ -134,13 +134,13 @@ export default function PackageDetailPage() {
                   <div className="flex flex-wrap gap-3">
                     <Link
                       to="/booking"
-                      className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-6 py-3 text-sm font-semibold text-white shadow-md shadow-pink-300/70 transition-all duration-200 ease-out hover:brightness-110 hover:shadow-lg hover:shadow-pink-300/80 active:scale-95"
+                      className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-6 py-3 text-sm font-semibold text-white shadow-[var(--brand-shadow-lg)] transition-all duration-200 ease-out hover:brightness-110 hover:shadow-[var(--brand-shadow-lg)] active:scale-95"
                     >
                       Book Now
                     </Link>
                     <Link
                       to="/packages"
-                      className="inline-flex items-center justify-center rounded-full border border-pink-200 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition-all duration-200 ease-out hover:border-[#BE123C] hover:bg-[#FFF7F9] active:scale-95"
+                      className="inline-flex items-center justify-center rounded-full border border-brand-border bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition-all duration-200 ease-out hover:border-brand-primary hover:bg-brand-surface-soft active:scale-95"
                     >
                       Kembali ke Packages
                     </Link>
@@ -153,7 +153,7 @@ export default function PackageDetailPage() {
             </div>
           </div>
           {/* Itinerary section */}
-          <div className="mt-14 space-y-6 border-t border-pink-100/60 pt-8">
+          <div className="mt-14 space-y-6 border-t border-brand-border-subtle/70 pt-8">
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400">
               Termasuk dalam paket ini
             </p>
@@ -184,7 +184,7 @@ export default function PackageDetailPage() {
                           'Experience yang dirancang untuk melengkapi hasil makeover-mu.'}
                       </p>
                     </div>
-                    <div className="overflow-hidden rounded-2xl bg-pink-50 shadow-sm shadow-pink-100/80">
+                    <div className="overflow-hidden rounded-2xl bg-brand-surface-soft shadow-sm shadow-[var(--brand-shadow-sm)]/80">
                       <img
                         src={service?.image || pkg.image}
                         alt={item}
@@ -198,7 +198,7 @@ export default function PackageDetailPage() {
             <div className="pt-4">
               <Link
                 to="/booking"
-                className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-[#BE123C] to-[#9D174D] px-6 py-3 text-sm font-semibold text-white shadow-md shadow-pink-300/70 transition-all duration-200 ease-out hover:brightness-110 hover:shadow-lg hover:shadow-pink-300/80 active:scale-95"
+                className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-brand-primary to-brand-primary-deep px-6 py-3 text-sm font-semibold text-white shadow-[var(--brand-shadow-lg)] transition-all duration-200 ease-out hover:brightness-110 hover:shadow-[var(--brand-shadow-lg)] active:scale-95"
               >
                 Book Paket Ini
               </Link>
